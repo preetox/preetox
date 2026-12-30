@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-label="FoxServe — Multi-tenant direct ordering &amp; kitchen SaaS for restaurants.">
+  <defs>
+    <linearGradient id="p-top-fs-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E39B38" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#E39B38" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#E39B38" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="p-glow-fs-dark" cx="82%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#E39B38" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#E39B38" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="p-card-fs-dark">
+      <rect x="0" y="0" width="1000" height="216" rx="16" />
+    </clipPath>
+    <clipPath id="p-art-fs-dark">
+      <rect x="612" y="20" width="368" height="176" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .s-dot-fs { animation: sdfs 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes sdfs { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    
+      .fs-ring { animation: fsRing 2.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes fsRing { 0% { transform: scale(0.75); opacity: 0.45; } 100% { transform: scale(1.75); opacity: 0; } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .s-dot-fs, .anim-fs { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#p-card-fs-dark)">
+    <rect width="1000" height="216" fill="#131318" />
+    <rect width="1000" height="216" fill="url(#p-glow-fs-dark)" />
+    <rect x="0" y="0" width="1000" height="2.5" fill="url(#p-top-fs-dark)" />
+
+    <!-- Left Editorial Info -->
+    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#E39B38">02</text>
+    <g transform="translate(76, 27)">
+      <rect width="121" height="21" rx="10.5" fill="#1B1B22" stroke="#24242D" stroke-width="1" />
+      <circle class="s-dot-fs" cx="11" cy="10.5" r="3" fill="#E39B38" />
+      <text x="20" y="14" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#B4B2BC">PRIVATE · LIVE</text>
+    </g>
+
+    <text x="38" y="88" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8" fill="#F4F2ED">FoxServe</text>
+    <text x="38" y="116" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" fill="#B4B2BC">Multi-tenant direct ordering &amp; kitchen SaaS for restaurants.</text>
+    <text x="38" y="137" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" fill="#72707E">24 themes, QR menus, thermal printing &amp; 11 languages.</text>
+
+    <rect x="38" y="158" width="89" height="24" rx="5" fill="#1B1B22" stroke="#2C2C37" stroke-width="1" /><text x="82.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#CFCED6">Next.js 15</text>
+    <rect x="135" y="158" width="75" height="24" rx="5" fill="#1B1B22" stroke="#2C2C37" stroke-width="1" /><text x="172.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#CFCED6">React 19</text>
+    <rect x="218" y="158" width="75" height="24" rx="5" fill="#1B1B22" stroke="#2C2C37" stroke-width="1" /><text x="255.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#CFCED6">Supabase</text>
+    <rect x="301" y="158" width="75" height="24" rx="5" fill="#1B1B22" stroke="#2C2C37" stroke-width="1" /><text x="338.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#CFCED6">AWS / CF</text>
+
+    <!-- Subtle action cue -->
+    <text x="594" y="42" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#72707E">preetox/fox-serve &#8599;</text>
+
+    <!-- Right Bespoke Animated Illustration Window -->
+    <rect x="612" y="20" width="368" height="176" rx="12" fill="#0E0E13" stroke="#24242D" stroke-width="1" />
+    <g clip-path="url(#p-art-fs-dark)">
+      
+      <!-- Subtle city grid -->
+      <path d="M620,64 H980 M620,108 H980 M620,152 H980 M676,20 V196 M746,20 V196 M816,20 V196 M886,20 V196" stroke="#1C1C24" stroke-width="1" />
+      <!-- Curved order route -->
+      <path id="fs-route-dark" d="M668,142 C720,62 812,168 914,76" fill="none" stroke="#E39B38" stroke-width="2" stroke-dasharray="5 5" opacity="0.7" />
+      <!-- Moving order dot -->
+      <circle r="5.5" fill="#E39B38" class="anim-fs">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M668,142 C720,62 812,168 914,76" />
+      </circle>
+      <!-- QR Storefront node -->
+      <g transform="translate(642, 110)">
+        <rect width="50" height="50" rx="10" fill="#131318" stroke="#E39B38" stroke-width="1.3" />
+        <rect x="11" y="11" width="10" height="10" rx="1.5" fill="#F4F2ED" />
+        <rect x="29" y="11" width="10" height="10" rx="1.5" fill="#F4F2ED" />
+        <rect x="11" y="29" width="10" height="10" rx="1.5" fill="#F4F2ED" />
+        <rect x="29" y="29" width="5" height="5" fill="#E39B38" />
+        <rect x="35" y="35" width="4" height="4" fill="#F4F2ED" />
+      </g>
+      <rect x="639" y="166" width="56" height="14" rx="4" fill="#0E0E13" opacity="0.92" />
+      <text x="667" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#72707E">QR ORDER</text>
+      <!-- Kitchen slip node -->
+      <g transform="translate(768, 62)">
+        <rect width="62" height="72" rx="8" fill="#131318" stroke="#24242D" stroke-width="1.2" />
+        <rect x="10" y="14" width="28" height="4.5" rx="2" fill="#E39B38" />
+        <rect x="10" y="26" width="42" height="3.5" rx="1.7" fill="#72707E" opacity="0.6" />
+        <rect x="10" y="35" width="36" height="3.5" rx="1.7" fill="#72707E" opacity="0.5" />
+        <rect x="10" y="44" width="42" height="3.5" rx="1.7" fill="#72707E" opacity="0.45" />
+        <rect x="10" y="56" width="22" height="6" rx="3" fill="#3BB584" opacity="0.8" />
+      </g>
+      <rect x="769" y="140" width="60" height="15" rx="4" fill="#0E0E13" opacity="0.94" />
+      <text x="799" y="150.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#72707E">80mm KOT</text>
+      <!-- Live pin -->
+      <g transform="translate(914, 76)">
+        <circle cx="0" cy="0" r="18" fill="#E39B38" opacity="0.16" class="anim-fs fs-ring" />
+        <circle cx="0" cy="0" r="9" fill="#131318" stroke="#E39B38" stroke-width="2" />
+        <circle cx="0" cy="0" r="3.5" fill="#E39B38" />
+      </g>
+      <text x="914" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#B4B2BC">DELIVERED</text>
+      <text x="958" y="42" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#E39B38">24 THEMES · 11 LANGS</text>
+    
+    </g>
+    <rect x="612" y="20" width="368" height="176" rx="12" fill="none" stroke="#24242D" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="214.5" rx="15.5" fill="none" stroke="#24242D" stroke-width="1.2" />
+</svg>

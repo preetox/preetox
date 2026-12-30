@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="PRE3TOX — Harshu, independent developer and builder">
+  <defs>
+    <radialGradient id="h-glow-o-light" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#C95E22" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#C95E22" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="h-glow-v-light" cx="18%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#6D54D8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#6D54D8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="h-border-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.55" />
+      <stop offset="35%" stop-color="#DDD8CE" stop-opacity="1" />
+      <stop offset="72%" stop-color="#DDD8CE" stop-opacity="1" />
+      <stop offset="100%" stop-color="#6D54D8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="h-beam-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E07234" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#6D54D8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="h-fox-body-light" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#EA8A50" />
+      <stop offset="55%" stop-color="#D46627" />
+      <stop offset="100%" stop-color="#AB4B18" />
+    </linearGradient>
+    <linearGradient id="h-fox-tail-light" x1="0%" y1="10%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#D46627" />
+      <stop offset="100%" stop-color="#AB4B18" />
+    </linearGradient>
+    <linearGradient id="h-word-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141417" />
+      <stop offset="70%" stop-color="#141417" />
+      <stop offset="100%" stop-color="#E07234" />
+    </linearGradient>
+    <pattern id="h-dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#D8D3C9" opacity="0.55" />
+    </pattern>
+    <clipPath id="h-clip-light">
+      <rect x="0" y="0" width="1200" height="390" rx="22" />
+    </clipPath>
+    <clipPath id="h-type-1-light">
+      <rect x="92" y="236" width="0" height="30">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0;350;350;0;0;0;0;0;0;0;0;0"
+          keyTimes="0;0.12;0.27;0.31;0.33;0.45;0.60;0.64;0.66;0.78;0.93;1" />
+      </rect>
+    </clipPath>
+    <clipPath id="h-type-2-light">
+      <rect x="92" y="236" width="0" height="30">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0;0;0;0;0;334;334;0;0;0;0;0"
+          keyTimes="0;0.12;0.27;0.31;0.33;0.45;0.60;0.64;0.66;0.78;0.93;1" />
+      </rect>
+    </clipPath>
+    <clipPath id="h-type-3-light">
+      <rect x="92" y="236" width="0" height="30">
+        <animate attributeName="width" dur="12s" repeatCount="indefinite"
+          values="0;0;0;0;0;0;0;0;0;342;342;0"
+          keyTimes="0;0.12;0.27;0.31;0.33;0.45;0.60;0.64;0.66;0.78;0.93;1" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .dot-pulse { animation: dotPulse 2.4s ease-in-out infinite; transform-origin: center; }
+    .fox-breathe { animation: foxBreathe 4.6s ease-in-out infinite; transform-origin: 955px 255px; }
+    .fox-tail { animation: foxTail 3.8s ease-in-out infinite; transform-origin: 1005px 270px; }
+    .fox-ear-l { animation: earTwitchL 6.5s ease-in-out infinite; transform-origin: 902px 156px; }
+    .fox-ear-r { animation: earTwitchR 7.2s ease-in-out infinite; transform-origin: 952px 156px; }
+    .fox-blink { animation: foxBlink 5.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .orbit-spin { animation: orbitSpin 28s linear infinite; transform-origin: 942px 212px; }
+    .gem-float { animation: gemFloat 4s ease-in-out infinite; }
+    .caret-blink { animation: caretBlink 0.9s steps(1) infinite; }
+    .beam-move { animation: beamMove 7s ease-in-out infinite; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.82); }
+    }
+    @keyframes foxBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes foxTail {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(5deg); }
+    }
+    @keyframes earTwitchL {
+      0%, 84%, 100% { transform: rotate(0deg); }
+      88% { transform: rotate(-7deg); }
+      92% { transform: rotate(2deg); }
+    }
+    @keyframes earTwitchR {
+      0%, 72%, 100% { transform: rotate(0deg); }
+      76% { transform: rotate(6deg); }
+      80% { transform: rotate(-1deg); }
+    }
+    @keyframes foxBlink {
+      0%, 44%, 48%, 90%, 94%, 100% { transform: scaleY(1); }
+      46%, 92% { transform: scaleY(0.12); }
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes gemFloat {
+      0%, 100% { transform: translateY(0px); opacity: 0.95; }
+      50% { transform: translateY(-8px); opacity: 1; }
+    }
+    @keyframes caretBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes beamMove {
+      0% { transform: translateX(-280px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-pulse, .fox-breathe, .fox-tail, .fox-ear-l, .fox-ear-r,
+      .fox-blink, .orbit-spin, .gem-float, .caret-blink, .beam-move {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#h-clip-light)">
+    <!-- Base canvas -->
+    <rect width="1200" height="390" fill="#F7F5F0" />
+    <rect width="1200" height="390" fill="url(#h-dots-light)" opacity="0.65" />
+    <rect width="1200" height="390" fill="url(#h-glow-o-light)" />
+    <rect width="1200" height="390" fill="url(#h-glow-v-light)" />
+
+    <!-- Top editorial chrome -->
+    <line x1="0" y1="62" x2="1200" y2="62" stroke="#E8E4DC" stroke-width="1" />
+    <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="2.2">
+      <!-- tiny geometric fox mark -->
+      <polygon points="56,37 62,22 69,31 76,22 82,37 69,43" fill="#C95E22" />
+      <polygon points="64,36 69,43 74,36 69,39" fill="#FBF7F0" />
+      <text x="96" y="36" fill="#141417" font-weight="700">PRE3TOX</text>
+      <text x="190" y="36" fill="#B5B1BA">/</text>
+      <text x="208" y="36" fill="#7A7784" font-size="11">INDEPENDENT DEVELOPER · INDIA</text>
+    </g>
+
+    <!-- Live status pill top right -->
+    <g transform="translate(970, 19)">
+      <rect width="174" height="26" rx="13" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
+      <circle class="dot-pulse" cx="16" cy="13" r="4" fill="#C95E22" />
+      <text x="31" y="17" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#4B4A54">ACTIVE · DEC 2026</text>
+    </g>
+
+    <!-- Subtle decorative index line -->
+    <text x="58" y="114" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="2.8" fill="#C95E22">00  //  HELLO, INTERNET</text>
+
+    <!-- Giant editorial name -->
+    <text x="54" y="182" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6" fill="url(#h-word-light)">Harshu.</text>
+
+    <!-- Editorial italic serif tagline -->
+    <text x="58" y="216" font-family="'Georgia', 'Iowan Old Style', 'Times New Roman', serif" font-style="italic" font-size="22" fill="#4B4A54">&#8220;breaking things until they work.&#8221;</text>
+
+    <!-- Animated typing terminal strip -->
+    <g transform="translate(0, 0)">
+      <rect x="58" y="236" width="528" height="36" rx="8" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
+      <text x="74" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700" fill="#C95E22">&#62;</text>
+
+      <g clip-path="url(#h-type-1-light)">
+        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">shipping local-first tools &amp; full-stack apps</text>
+      </g>
+      <g clip-path="url(#h-type-2-light)">
+        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">experimenting with 3d web &amp; edge workers</text>
+      </g>
+      <g clip-path="url(#h-type-3-light)">
+        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">disappearing into projects until they work</text>
+      </g>
+
+      <rect class="caret-blink" x="94" y="247" width="8" height="15" rx="1.5" fill="#C95E22" opacity="0.85">
+        <animate attributeName="x" dur="12s" repeatCount="indefinite"
+          values="94;444;444;94;94;428;428;94;94;436;436;94"
+          keyTimes="0;0.12;0.27;0.31;0.33;0.45;0.60;0.64;0.66;0.78;0.93;1" />
+      </rect>
+    </g>
+
+    <!-- Crisp bottom-left metadata strip -->
+    <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#7A7784">
+      <text x="58" y="328" fill="#4B4A54">@preetox</text>
+      <text x="130" y="328" fill="#B5B1BA">·</text>
+      <text x="148" y="328">10 repos (2 public)</text>
+      <text x="294" y="328" fill="#B5B1BA">·</text>
+      <text x="312" y="328">175 contributions in 2026</text>
+      <text x="498" y="328" fill="#B5B1BA">·</text>
+      <text x="516" y="328">est. Jan 2026</text>
+    </g>
+
+    <!-- Right-side Original Animated Geometric Fox Stage -->
+    <g>
+      <!-- Subtle orbital rings -->
+      <circle cx="942" cy="212" r="128" fill="none" stroke="#DDD8CE" stroke-width="1" stroke-dasharray="3 7" opacity="0.7" />
+      <g class="orbit-spin">
+        <ellipse cx="942" cy="212" rx="108" ry="108" fill="none" stroke="#C95E22" stroke-width="1" opacity="0.25" stroke-dasharray="28 190 12 120" />
+        <circle cx="1050" cy="212" r="4" fill="#E07234" />
+        <circle cx="834" cy="212" r="2.8" fill="#6D54D8" opacity="0.85" />
+      </g>
+      <!-- Subtle inner halo plate -->
+      <circle cx="942" cy="212" r="88" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" opacity="0.92" />
+      <!-- Ground contact shadow -->
+      <ellipse cx="944" cy="285" rx="64" ry="7.5" fill="#000000" opacity="0.10" />
+
+      <!-- Floating code-diamond crystal (nested g so CSS transform preserves position) -->
+      <g transform="translate(812, 118)">
+        <g class="gem-float">
+          <polygon points="18,0 34,18 18,36 2,18" fill="#F4F1EB" stroke="#6D54D8" stroke-width="1.3" />
+          <path d="M13 13 L8 18 L13 23 M23 13 L28 18 L23 23" fill="none" stroke="#6D54D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+      </g>
+
+      <!-- Floating spark dot -->
+      <g transform="translate(1062, 128)">
+        <g class="gem-float" style="animation-delay:1.1s">
+          <path d="M8,0 L10,6 L16,8 L10,10 L8,16 L6,10 L0,8 L6,6 Z" fill="#E07234" opacity="0.88" />
+        </g>
+      </g>
+
+      <!-- Original Editorial Geometric Fox -->
+      <g class="fox-breathe">
+        <!-- Sweeping curved tail (animated sway) -->
+        <g class="fox-tail">
+          <path d="M982,272 C1022,274 1054,244 1044,205 C1038,184 1020,174 1004,174 C1018,194 1018,224 996,248 Z" fill="url(#h-fox-tail-light)" />
+          <!-- Cream tail tip -->
+          <path d="M1044,205 C1038,184 1020,174 1004,174 C1010,183 1014,193 1014,204 C1024,208 1036,208 1044,205 Z" fill="#FBF7F0" />
+          <path d="M1004,174 C1012,184 1014,194 1014,204 L1026,196 Z" fill="#E5DDD0" opacity="0.55" />
+        </g>
+
+        <!-- Seated body (layered geometric facets) -->
+        <polygon points="894,284 912,208 968,208 988,284" fill="url(#h-fox-body-light)" />
+        <polygon points="940,208 968,208 988,284 950,284" fill="#AB4B18" opacity="0.45" />
+        <!-- Cream chest ruff -->
+        <polygon points="914,212 940,212 954,258 940,278 920,256" fill="#FBF7F0" />
+        <polygon points="940,212 954,258 940,278" fill="#E5DDD0" opacity="0.5" />
+        <!-- Front paws -->
+        <rect x="908" y="276" width="22" height="10" rx="5" fill="#5A3324" />
+        <rect x="938" y="276" width="22" height="10" rx="5" fill="#5A3324" />
+
+        <!-- Head group -->
+        <g transform="translate(0, 2)">
+          <!-- Left Ear -->
+          <g class="fox-ear-l">
+            <polygon points="884,170 874,114 916,150" fill="#D46627" />
+            <polygon points="886,162 880,127 906,150" fill="#5A3324" />
+          </g>
+          <!-- Right Ear -->
+          <g class="fox-ear-r">
+            <polygon points="944,150 976,112 978,170" fill="#AB4B18" />
+            <polygon points="952,150 972,126 973,162" fill="#5A3324" />
+          </g>
+          <!-- Cranium & cheeks -->
+          <polygon points="878,166 930,142 982,166 976,204 930,224 884,204" fill="url(#h-fox-body-light)" />
+          <!-- Top forehead highlight facet -->
+          <polygon points="878,166 930,142 982,166 930,174" fill="#EA8A50" opacity="0.35" />
+          <!-- Left & right cream cheek masks -->
+          <polygon points="878,186 912,188 930,224 888,206" fill="#FBF7F0" />
+          <polygon points="982,186 948,188 930,224 972,206" fill="#E5DDD0" />
+          <!-- Muzzle bridge -->
+          <polygon points="914,186 946,186 930,224" fill="#FBF7F0" />
+          <!-- Nose -->
+          <polygon points="922,208 938,208 930,219" fill="#1C1A1F" />
+          <circle cx="927" cy="211" r="1.5" fill="#FFFFFF" opacity="0.55" />
+          <!-- Blinking Eyes -->
+          <g class="fox-blink">
+            <ellipse cx="908" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" />
+            <circle cx="909.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.9" />
+          </g>
+          <g class="fox-blink">
+            <ellipse cx="950" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" />
+            <circle cx="951.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.9" />
+          </g>
+        </g>
+      </g>
+
+      <!-- Tiny mono caption under fox -->
+      <text x="942" y="328" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#7A7784">FIG. 01 — FOX.IDLE()</text>
+    </g>
+
+    <!-- Bottom traveling ember beam -->
+    <line x1="0" y1="364" x2="1200" y2="364" stroke="#E8E4DC" stroke-width="1" />
+    <rect class="beam-move" x="0" y="363" width="240" height="2" fill="url(#h-beam-light)" />
+    <rect x="0" y="364" width="1200" height="26" fill="#EFECE5" opacity="0.55" />
+    <text x="58" y="381" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#7A7784">INDEX: 01 ABOUT  ·  02 WORK  ·  03 BUILDING  ·  04 STACK  ·  05 JOURNEY  ·  06 ACTIVITY  ·  07 CONNECT</text>
+    <text x="1142" y="381" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#C95E22">SCROLL &#8595;</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="21.5" fill="none" stroke="url(#h-border-light)" stroke-width="1.5" />
+</svg>

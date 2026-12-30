@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-label="Unwrapd — Interactive 3D gifting village opened on the big day.">
+  <defs>
+    <linearGradient id="p-top-uw-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A8811C" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#A8811C" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#A8811C" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="p-glow-uw-light" cx="82%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#A8811C" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#A8811C" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="p-card-uw-light">
+      <rect x="0" y="0" width="1000" height="216" rx="16" />
+    </clipPath>
+    <clipPath id="p-art-uw-light">
+      <rect x="612" y="20" width="368" height="176" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .s-dot-uw { animation: sduw 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes sduw { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    
+      .uw-lid { animation: uwLid 3.8s ease-in-out infinite; }
+      .uw-sp { animation: uwSpark 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .uw-sp2 { animation: uwSpark 3.4s ease-in-out 0.9s infinite; transform-box: fill-box; transform-origin: center; }
+      .uw-s1 { animation: uwSnow 6s linear infinite; }
+      .uw-s2 { animation: uwSnow 7.5s linear 1.5s infinite; }
+      .uw-s3 { animation: uwSnow 5.5s linear 0.7s infinite; }
+      @keyframes uwLid { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
+      @keyframes uwSpark { 0%, 100% { transform: scale(0.5); opacity: 0.25; } 50% { transform: scale(1.15); opacity: 1; } }
+      @keyframes uwSnow { 0% { transform: translateY(0px); opacity: 0; } 15% { opacity: 0.65; } 85% { opacity: 0.5; } 100% { transform: translateY(120px); opacity: 0; } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .s-dot-uw, .anim-uw { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#p-card-uw-light)">
+    <rect width="1000" height="216" fill="#FFFFFF" />
+    <rect width="1000" height="216" fill="url(#p-glow-uw-light)" />
+    <rect x="0" y="0" width="1000" height="2.5" fill="url(#p-top-uw-light)" />
+
+    <!-- Left Editorial Info -->
+    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#A8811C">06</text>
+    <g transform="translate(76, 27)">
+      <rect width="141" height="21" rx="10.5" fill="#F4F1EA" stroke="#DDD8CE" stroke-width="1" />
+      <circle class="s-dot-uw" cx="11" cy="10.5" r="3" fill="#A8811C" />
+      <text x="20" y="14" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#4B4A54">PRIVATE · PHASE 3</text>
+    </g>
+
+    <text x="38" y="88" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8" fill="#141417">Unwrapd</text>
+    <text x="38" y="116" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" fill="#4B4A54">Interactive 3D gifting village opened on the big day.</text>
+    <text x="38" y="137" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" fill="#7A7784">6 festive centerpieces, audio, media gifts &amp; server-clock unlock.</text>
+
+    <rect x="38" y="158" width="75" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="75.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">Three.js</text>
+    <rect x="121" y="158" width="40" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="141.0" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">R3F</text>
+    <rect x="169" y="158" width="89" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="213.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">CF Workers</text>
+    <rect x="266" y="158" width="75" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="303.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">Supabase</text>
+
+    <!-- Subtle action cue -->
+    <text x="594" y="42" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#7A7784">preetox/unwrapd &#8599;</text>
+
+    <!-- Right Bespoke Animated Illustration Window -->
+    <rect x="612" y="20" width="368" height="176" rx="12" fill="#F2EFE9" stroke="#DDD8CE" stroke-width="1" />
+    <g clip-path="url(#p-art-uw-light)">
+      
+      <!-- Falling snow dots -->
+      <g fill="#141417" opacity="0.55">
+        <circle cx="654" cy="40" r="2" class="anim-uw uw-s1" />
+        <circle cx="716" cy="28" r="1.8" class="anim-uw uw-s2" />
+        <circle cx="888" cy="36" r="2.1" class="anim-uw uw-s1" />
+        <circle cx="940" cy="54" r="1.6" class="anim-uw uw-s3" />
+        <circle cx="748" cy="58" r="1.4" class="anim-uw uw-s3" />
+        <circle cx="842" cy="30" r="1.7" class="anim-uw uw-s2" />
+      </g>
+      <!-- Snow ground curve -->
+      <path d="M612,162 Q796,144 980,162 L980,196 L612,196 Z" fill="#F4F1EB" opacity="0.85" />
+      <ellipse cx="796" cy="158" rx="54" ry="8" fill="#000000" opacity="0.10" />
+      <!-- Isometric Gift Box Base -->
+      <g transform="translate(796, 122)">
+        <polygon points="0,34 -44,12 -44,-22 0,0" fill="#A8811C" opacity="0.72" />
+        <polygon points="0,34 44,12 44,-22 0,0" fill="#A8811C" opacity="0.48" />
+        <!-- Ribbons on sides -->
+        <polygon points="-18,25 -26,21 -26,-13 -18,-9" fill="#6D54D8" opacity="0.9" />
+        <polygon points="18,25 26,21 26,-13 18,-9" fill="#6D54D8" opacity="0.75" />
+        <!-- Animated hovering lid -->
+        <g class="anim-uw uw-lid">
+          <polygon points="0,-3 48,-27 0,-48 -48,-27" fill="#FFFFFF" stroke="#A8811C" stroke-width="1.4" />
+          <polygon points="-48,-27 0,-3 0,6 -48,-18" fill="#A8811C" opacity="0.88" />
+          <polygon points="48,-27 0,-3 0,6 48,-18" fill="#A8811C" opacity="0.62" />
+          <!-- Cross ribbon on top -->
+          <path d="M-24,-15 L24,-37 M-24,-37 L24,-15" stroke="#6D54D8" stroke-width="5.5" stroke-linecap="round" />
+          <!-- Bow loops -->
+          <ellipse cx="-11" cy="-37" rx="10" ry="5.5" fill="none" stroke="#6D54D8" stroke-width="3" transform="rotate(-18 -11 -37)" />
+          <ellipse cx="11" cy="-37" rx="10" ry="5.5" fill="none" stroke="#6D54D8" stroke-width="3" transform="rotate(18 11 -37)" />
+        </g>
+      </g>
+      <!-- Rising sparkle stars -->
+      <path d="M796,52 L798,58 L804,60 L798,62 L796,68 L794,62 L788,60 L794,58 Z" fill="#A8811C" class="anim-uw uw-sp" />
+      <path d="M838,66 L839.5,70 L843.5,71.5 L839.5,73 L838,77 L836.5,73 L832.5,71.5 L836.5,70 Z" fill="#6D54D8" class="anim-uw uw-sp2" />
+      <text x="634" y="182" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#A8811C">6 THEMES · 3D + 2D FALLBACK</text>
+      <text x="958" y="182" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9" fill="#7A7784">EN / HI</text>
+    
+    </g>
+    <rect x="612" y="20" width="368" height="176" rx="12" fill="none" stroke="#DDD8CE" stroke-width="1" />
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="214.5" rx="15.5" fill="none" stroke="#DDD8CE" stroke-width="1.2" />
+</svg>

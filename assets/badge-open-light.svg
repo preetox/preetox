@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 28" width="186" height="28" role="img" aria-label="FOCUS: OPEN + INDIE">
+  <style>
+    .bp { animation: bPulse 2.4s ease-in-out infinite; transform-origin: 14px 14px; }
+    @keyframes bPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.42; transform: scale(0.78); }
+    }
+    @media (prefers-reduced-motion: reduce) { .bp { animation: none !important; } }
+  </style>
+  <rect x="0.75" y="0.75" width="184.5" height="26.5" rx="13.25" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
+  <circle class="bp" cx="14" cy="14" r="3.6" fill="#6D54D8" />
+  <text x="24" y="17.8" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="0.8" fill="#7A7784">FOCUS</text>
+  <line x1="66" y1="7" x2="66" y2="21" stroke="#DDD8CE" stroke-width="1" />
+  <text x="76" y="17.8" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#141417">OPEN + INDIE</text>
+</svg>
