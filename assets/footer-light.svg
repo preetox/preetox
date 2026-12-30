@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Closing signature by Harshu — preetox">
   <defs>
     <radialGradient id="f-glow-light" cx="50%" cy="100%" r="55%">
-      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.09" />
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.10" />
       <stop offset="100%" stop-color="#C95E22" stop-opacity="0" />
     </radialGradient>
     <clipPath id="f-clip-light">
@@ -9,52 +9,86 @@
     </clipPath>
   </defs>
   <style>
-    .f-sig { stroke-dasharray: 280; stroke-dashoffset: 0; animation: fDraw 5.5s ease-in-out infinite; }
-    .f-dot { animation: fPulse 2.6s ease-in-out infinite; }
-    .f-zzz { animation: fZzz 3.6s ease-in-out infinite; }
+    .f-sig { stroke-dasharray: 280; stroke-dashoffset: 0; animation: fDraw 6.4s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+    .f-breathe { animation: fBreathe 4.6s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: center bottom; }
+    .f-tail { animation: fTail 6.2s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: left bottom; }
+    .f-beacon-ring { animation: fBeacon 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite; transform-box: fill-box; transform-origin: center; }
+    .f-beacon-core { animation: fPulse 3.2s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+    .f-z1 { animation: fZ 4.4s cubic-bezier(0.37, 0, 0.63, 1) 0s infinite; }
+    .f-z2 { animation: fZ 4.4s cubic-bezier(0.37, 0, 0.63, 1) 1.4s infinite; }
+    .f-z3 { animation: fZ 4.4s cubic-bezier(0.37, 0, 0.63, 1) 2.8s infinite; }
     @keyframes fDraw {
-      0%, 55% { stroke-dashoffset: 0; opacity: 1; }
-      72% { stroke-dashoffset: -280; opacity: 0.2; }
-      73% { stroke-dashoffset: 280; opacity: 0.2; }
-      95%, 100% { stroke-dashoffset: 0; opacity: 1; }
+      0%, 58% { stroke-dashoffset: 0; opacity: 1; }
+      74% { stroke-dashoffset: -280; opacity: 0.18; }
+      75% { stroke-dashoffset: 280; opacity: 0.18; }
+      96%, 100% { stroke-dashoffset: 0; opacity: 1; }
     }
-    @keyframes fPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes fZzz { 0%, 100% { transform: translateY(0px); opacity: 0.45; } 50% { transform: translateY(-6px); opacity: 0.95; } }
+    @keyframes fBreathe {
+      0%, 100% { transform: scaleY(1) scaleX(1); }
+      50% { transform: scaleY(1.06) scaleX(0.99); }
+    }
+    @keyframes fTail {
+      0%, 76%, 100% { transform: rotate(0deg); }
+      84% { transform: rotate(-6deg); }
+      92% { transform: rotate(2deg); }
+    }
+    @keyframes fBeacon {
+      0% { transform: scale(0.7); opacity: 0.65; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes fPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @keyframes fZ {
+      0% { transform: translate(0px, 6px) scale(0.8); opacity: 0; }
+      28% { opacity: 0.92; }
+      75% { opacity: 0.45; }
+      100% { transform: translate(10px, -22px) scale(1.18); opacity: 0; }
+    }
     @media (prefers-reduced-motion: reduce) {
-      .f-sig, .f-dot, .f-zzz { animation: none !important; stroke-dashoffset: 0; }
+      .f-sig, .f-breathe, .f-tail, .f-beacon-ring, .f-beacon-core, .f-z1, .f-z2, .f-z3 {
+        animation: none !important; stroke-dashoffset: 0;
+      }
     }
   </style>
   <g clip-path="url(#f-clip-light)">
     <rect width="1200" height="176" fill="#FFFFFF" />
     <rect width="1200" height="176" fill="url(#f-glow-light)" />
 
-    <!-- Curled sleeping fox motif left -->
+    <!-- Curled sleeping fox with soft breathing & rising zzz -->
     <g transform="translate(88, 92)">
-      <ellipse cx="0" cy="24" rx="40" ry="16" fill="#AB4B18" opacity="0.45" />
-      <path d="M-32,20 C-34,2 -10,-12 10,-6 C26,-1 34,12 30,22 C20,30 -16,32 -32,20 Z" fill="#D46627" />
-      <path d="M12,24 C28,22 38,10 34,-2 C24,2 14,10 12,24 Z" fill="#FBF7F0" />
-      <polygon points="-24,0 -28,-12 -15,-5" fill="#D46627" />
-      <polygon points="-14,-4 -8,-14 -4,-1" fill="#AB4B18" />
-      <path d="M-21,8 Q-17,11 -13,8" fill="none" stroke="#1C1A1F" stroke-width="1.4" stroke-linecap="round" />
-      <circle cx="-25" cy="14" r="2.2" fill="#1C1A1F" />
-      <text x="-4" y="-14" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#7A7784" class="f-zzz">z</text>
-      <text x="6" y="-23" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" fill="#C95E22" class="f-zzz">z</text>
+      <ellipse cx="0" cy="24" rx="40" ry="16" fill="#AB4B18" opacity="0.42" />
+      <g class="f-breathe">
+        <path d="M-32,20 C-34,2 -10,-12 10,-6 C26,-1 34,12 30,22 C20,30 -16,32 -32,20 Z" fill="#D46627" />
+        <g class="f-tail">
+          <path d="M12,24 C28,22 38,10 34,-2 C24,2 14,10 12,24 Z" fill="#FBF7F0" />
+        </g>
+        <polygon points="-24,0 -28,-12 -15,-5" fill="#D46627" />
+        <polygon points="-14,-4 -8,-14 -4,-1" fill="#AB4B18" />
+        <path d="M-21,8 Q-17,11 -13,8" fill="none" stroke="#1C1A1F" stroke-width="1.4" stroke-linecap="round" />
+        <circle cx="-25" cy="14" r="2.2" fill="#1C1A1F" />
+      </g>
+      <text x="-6" y="-12" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#7A7784" class="f-z1">z</text>
+      <text x="4" y="-16" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" fill="#C95E22" class="f-z2">z</text>
+      <text x="14" y="-20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#6D54D8" class="f-z3">z</text>
     </g>
 
-    <!-- Center editorial sign-off -->
     <text x="600" y="64" text-anchor="middle" font-family="'Georgia', 'Iowan Old Style', 'Times New Roman', serif" font-style="italic" font-size="25" fill="#141417">Thanks for scrolling &#8212; go build something weird.</text>
 
-    <!-- Animated monoline signature flourish -->
+    <!-- Monoline signature + gliding glowing pen nib -->
     <path class="f-sig" d="M475,92 C515,82 548,106 588,90 C618,78 652,102 688,92 C704,88 716,84 726,86" fill="none" stroke="#C95E22" stroke-width="2.2" stroke-linecap="round" />
+    <g>
+      <circle r="6" fill="#E07234" opacity="0.28" />
+      <circle r="2.5" fill="#E07234" />
+      <animateMotion dur="6.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1" path="M475,92 C515,82 548,106 588,90 C618,78 652,102 688,92 C704,88 716,84 726,86" />
+    </g>
 
     <text x="600" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#4B4A54">HARSHU  ·  @PREETOX  ·  INDIA</text>
     <text x="600" y="150" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.8" letter-spacing="1.2" fill="#7A7784">Self-contained SVGs, Markdown &amp; mild stubbornness · No tracking, no fake metrics</text>
 
-    <!-- Right-side pulsing ember beacon -->
+    <!-- Right-side sonar ember beacon -->
     <g transform="translate(1106, 88)">
-      <circle cx="0" cy="0" r="16" fill="#C95E22" opacity="0.14" class="f-dot" />
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#C95E22" stroke-width="1.3" class="f-beacon-ring" />
       <polygon points="0,-9 8,0 0,9 -8,0" fill="none" stroke="#C95E22" stroke-width="1.5" />
-      <circle cx="0" cy="0" r="2.6" fill="#C95E22" class="f-dot" />
+      <circle cx="0" cy="0" r="2.8" fill="#C95E22" class="f-beacon-core" />
     </g>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="17.5" fill="none" stroke="#DDD8CE" stroke-width="1.2" />

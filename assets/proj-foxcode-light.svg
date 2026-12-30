@@ -1,12 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-label="FOXCODE — Local-first autonomous AI coding desktop IDE with Fox.">
   <defs>
     <linearGradient id="p-top-fc-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.85" />
-      <stop offset="45%" stop-color="#C95E22" stop-opacity="0.15" />
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#C95E22" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#C95E22" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="p-glow-fc-light" cx="82%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.10" />
+    <linearGradient id="p-sheen-fc-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C95E22" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C95E22" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="p-glow-fc-light" cx="82%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#C95E22" stop-opacity="0.11" />
       <stop offset="100%" stop-color="#C95E22" stop-opacity="0" />
     </radialGradient>
     <clipPath id="p-card-fc-light">
@@ -17,20 +22,40 @@
     </clipPath>
   </defs>
   <style>
-    .s-dot-fc { animation: sdfc 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes sdfc { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .s-sonar-fc { animation: ssfc 2.8s cubic-bezier(0.16, 1, 0.3, 1) 0s infinite; transform-box: fill-box; transform-origin: center; }
+    .p-edge-fc { animation: pefc 7.2s cubic-bezier(0.37, 0, 0.63, 1) 0s infinite; }
+    @keyframes ssfc { 0% { transform: scale(0.9); opacity: 0.72; } 80%, 100% { transform: scale(2.6); opacity: 0; } }
+    @keyframes pefc {
+      0% { transform: translateX(-220px); opacity: 0; }
+      14% { opacity: 1; }
+      84% { opacity: 1; }
+      100% { transform: translateX(1040px); opacity: 0; }
+    }
     
-      .fc-l1 { animation: fcPulse 4.2s ease-in-out infinite; }
-      .fc-l2 { animation: fcPulse 4.2s ease-in-out 0.6s infinite; }
-      .fc-l3 { animation: fcPulse 4.2s ease-in-out 1.2s infinite; }
-      .fc-cur { animation: fcBlink 1s steps(1) infinite; }
-      .fc-fox { animation: fcBob 3.4s ease-in-out infinite; }
-      @keyframes fcPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes fcBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes fcBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      .fc-l0 { animation: fcType 5.6s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: left center; }
+      .fc-l1 { animation: fcType 5.6s cubic-bezier(0.37, 0, 0.63, 1) 0.35s infinite; transform-box: fill-box; transform-origin: left center; }
+      .fc-l2 { animation: fcType 5.6s cubic-bezier(0.37, 0, 0.63, 1) 0.7s infinite; transform-box: fill-box; transform-origin: left center; }
+      .fc-l3 { animation: fcType 5.6s cubic-bezier(0.37, 0, 0.63, 1) 1.05s infinite; transform-box: fill-box; transform-origin: left center; }
+      .fc-diff-g { animation: fcBg 5.6s cubic-bezier(0.37, 0, 0.63, 1) 0.7s infinite; opacity: 0.14; }
+      .fc-diff-o { animation: fcBg 5.6s cubic-bezier(0.37, 0, 0.63, 1) 1.05s infinite; opacity: 0.14; }
+      .fc-cur { animation: fcCur 1.1s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+      .fc-fox { animation: fcBob 3.8s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
+      .fc-eyes { animation: fcBlink 5.4s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes fcType {
+        0%, 100% { transform: scaleX(0.92); opacity: 0.85; }
+        45% { transform: scaleX(1); opacity: 1; }
+        75% { transform: scaleX(0.55); opacity: 0.42; }
+      }
+      @keyframes fcBg {
+        0%, 100% { opacity: 0.10; }
+        45% { opacity: 0.24; }
+      }
+      @keyframes fcCur { 0%, 100% { opacity: 1; } 50% { opacity: 0.16; } }
+      @keyframes fcBob { 0%, 100% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-6px) rotate(-1.5deg); } }
+      @keyframes fcBlink { 0%, 44%, 49%, 100% { transform: scaleY(1); } 46.5% { transform: scaleY(0.1); } }
     
     @media (prefers-reduced-motion: reduce) {
-      .s-dot-fc, .anim-fc { animation: none !important; }
+      .s-sonar-fc, .p-edge-fc, .anim-fc { animation: none !important; }
     }
   </style>
 
@@ -38,12 +63,13 @@
     <rect width="1000" height="216" fill="#FFFFFF" />
     <rect width="1000" height="216" fill="url(#p-glow-fc-light)" />
     <rect x="0" y="0" width="1000" height="2.5" fill="url(#p-top-fc-light)" />
+    <rect class="p-edge-fc" x="0" y="0" width="190" height="2.5" fill="url(#p-sheen-fc-light)" />
 
-    <!-- Left Editorial Info -->
     <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#C95E22">01</text>
     <g transform="translate(76, 27)">
       <rect width="168" height="21" rx="10.5" fill="#F4F1EA" stroke="#DDD8CE" stroke-width="1" />
-      <circle class="s-dot-fc" cx="11" cy="10.5" r="3" fill="#1F8A61" />
+      <circle class="s-sonar-fc" cx="11" cy="10.5" r="3" fill="#1F8A61" />
+      <circle cx="11" cy="10.5" r="2.9" fill="#1F8A61" />
       <text x="20" y="14" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#4B4A54">PUBLIC · MIT · v3.0.0</text>
     </g>
 
@@ -56,10 +82,8 @@
     <rect x="238" y="158" width="75" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="275.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">React 18</text>
     <rect x="321" y="158" width="61" height="24" rx="5" fill="#F4F1EA" stroke="#DDD7CC" stroke-width="1" /><text x="351.5" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#3E3D47">Monaco</text>
 
-    <!-- Subtle action cue -->
     <text x="594" y="42" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#7A7784">preetox/foxcode &#8599;</text>
 
-    <!-- Right Bespoke Animated Illustration Window -->
     <rect x="612" y="20" width="368" height="176" rx="12" fill="#F2EFE9" stroke="#DDD8CE" stroke-width="1" />
     <g clip-path="url(#p-art-fc-light)">
       
@@ -70,24 +94,26 @@
       <circle cx="657" cy="46" r="3" fill="#E3B341" />
       <circle cx="669" cy="46" r="3" fill="#3BB584" />
       <text x="688" y="49.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#7A7784">foxcode · agent.ts</text>
-      <!-- Animated code lines -->
-      <rect x="646" y="72" width="110" height="6" rx="3" fill="#C95E22" opacity="0.85" />
+      <!-- Staggered smooth GPU scaleX code stream -->
+      <rect x="646" y="72" width="110" height="6" rx="3" fill="#C95E22" class="anim-fc fc-l0" />
       <rect x="764" y="72" width="68" height="6" rx="3" fill="#7A7784" opacity="0.45" />
-      <rect x="660" y="88" width="150" height="6" rx="3" fill="#4B4A54" opacity="0.42" class="anim-fc fc-l1" />
-      <rect x="646" y="102" width="230" height="14" rx="3" fill="#1F8A61" opacity="0.14" />
-      <rect x="660" y="106" width="182" height="6" rx="3" fill="#1F8A61" opacity="0.88" class="anim-fc fc-l2" />
-      <rect x="646" y="121" width="176" height="14" rx="3" fill="#C95E22" opacity="0.14" />
-      <rect x="660" y="125" width="128" height="6" rx="3" fill="#E07234" opacity="0.85" class="anim-fc fc-l3" />
-      <rect x="660" y="146" width="90" height="6" rx="3" fill="#7A7784" opacity="0.4" />
-      <rect x="756" y="144" width="6" height="11" rx="1" fill="#C95E22" class="anim-fc fc-cur" />
-      <!-- Mini fox buddy chip -->
+      <rect x="660" y="88" width="150" height="6" rx="3" fill="#4B4A54" class="anim-fc fc-l1" />
+      <rect x="646" y="102" width="230" height="14" rx="3" fill="#1F8A61" class="anim-fc fc-diff-g" />
+      <rect x="660" y="106" width="182" height="6" rx="3" fill="#1F8A61" class="anim-fc fc-l2" />
+      <rect x="646" y="121" width="176" height="14" rx="3" fill="#C95E22" class="anim-fc fc-diff-o" />
+      <rect x="660" y="125" width="128" height="6" rx="3" fill="#E07234" class="anim-fc fc-l3" />
+      <rect x="660" y="146" width="90" height="6" rx="3" fill="#7A7784" opacity="0.48" />
+      <rect x="756" y="143.5" width="6" height="11" rx="1.5" fill="#C95E22" class="anim-fc fc-cur" />
+      <!-- Mini blinking Fox buddy -->
       <g transform="translate(894, 128)">
         <g class="anim-fc fc-fox">
           <rect x="0" y="0" width="54" height="42" rx="9" fill="#F4F1EB" stroke="#C95E22" stroke-width="1.2" />
           <polygon points="15,27 13,12 22,19 27,16 32,19 41,12 39,27 27,34" fill="#D46627" />
           <polygon points="21,26 27,34 33,26 27,29" fill="#FBF7F0" />
-          <circle cx="22" cy="23" r="1.4" fill="#1C1A1F" />
-          <circle cx="32" cy="23" r="1.4" fill="#1C1A1F" />
+          <g class="anim-fc fc-eyes">
+            <circle cx="22" cy="23" r="1.5" fill="#1C1A1F" />
+            <circle cx="32" cy="23" r="1.5" fill="#1C1A1F" />
+          </g>
         </g>
       </g>
     
