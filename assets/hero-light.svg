@@ -53,7 +53,6 @@
     <clipPath id="h-word-clip-light">
       <text x="54" y="182" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6">Harshu.</text>
     </clipPath>
-    <!-- Silky spline-eased typing reveals (1:1 synced with caret X!) -->
     <clipPath id="h-type-1-light">
       <rect x="92" y="236" width="352" height="34">
         <animate attributeName="width" dur="13.5s" repeatCount="indefinite"
@@ -107,108 +106,31 @@
     .beam-move { animation: hBeam 7.5s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
     .scroll-bob { animation: hScroll 2.6s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
     .term-glow { animation: hTermGlow 6s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
-
-    @keyframes hSonar {
-      0% { transform: scale(1); opacity: 0.65; }
-      80%, 100% { transform: scale(2.8); opacity: 0; }
-    }
-    @keyframes hHalo {
-      0%, 100% { transform: scale(0.96); opacity: 0.65; }
-      50% { transform: scale(1.08); opacity: 1; }
-    }
-    @keyframes hBreathe {
-      0%, 100% { transform: translateY(0px) scaleY(1); }
-      50% { transform: translateY(-4.5px) scaleY(1.012); }
-    }
-    @keyframes hShadow {
-      0%, 100% { transform: scaleX(1); opacity: 0.10; }
-      50% { transform: scaleX(0.91); opacity: 0.072; }
-    }
-    @keyframes hHeadTilt {
-      0%, 35%, 100% { transform: rotate(0deg); }
-      46%, 58% { transform: rotate(-2.2deg); }
-      72%, 82% { transform: rotate(1.4deg); }
-    }
-    @keyframes hTail {
-      0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(6.5deg); }
-    }
-    @keyframes hEarL {
-      0%, 78%, 100% { transform: rotate(0deg); }
-      82% { transform: rotate(-8deg); }
-      86% { transform: rotate(2.5deg); }
-      90% { transform: rotate(0deg); }
-    }
-    @keyframes hEarR {
-      0%, 66%, 100% { transform: rotate(0deg); }
-      70% { transform: rotate(7deg); }
-      74% { transform: rotate(-1.5deg); }
-      78% { transform: rotate(0deg); }
-    }
-    @keyframes hBlink {
-      0%, 40%, 44%, 47%, 50%, 88%, 92%, 100% { transform: scaleY(1); }
-      42%, 48.5%, 90% { transform: scaleY(0.08); }
-    }
-    @keyframes hGlance {
-      0%, 28%, 68%, 100% { transform: translateX(0px); }
-      36%, 52% { transform: translateX(-1.8px); }
-      76%, 88% { transform: translateX(1.1px); }
-    }
-    @keyframes hSpinCW {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes hSpinCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes hGemDrift {
-      0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
-      25% { transform: translate(4px, -7px) rotate(3deg); }
-      50% { transform: translate(0px, -11px) rotate(0deg); }
-      75% { transform: translate(-4px, -5px) rotate(-3deg); }
-    }
-    @keyframes hSpark {
-      0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.45; }
-      50% { transform: scale(1.18) rotate(18deg); opacity: 1; }
-    }
-    @keyframes hMote {
-      0% { transform: translateY(12px) translateX(0px); opacity: 0; }
-      20% { opacity: 0.72; }
-      55% { transform: translateY(-22px) translateX(5px); opacity: 0.55; }
-      100% { transform: translateY(-56px) translateX(-3px); opacity: 0; }
-    }
-    @keyframes hCaret {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.18; }
-    }
-    @keyframes hSheen {
-      0%, 42% { transform: translateX(-160px) skewX(-20deg); opacity: 0; }
-      52% { opacity: 1; }
-      72% { transform: translateX(420px) skewX(-20deg); opacity: 0; }
-      100% { transform: translateX(420px) skewX(-20deg); opacity: 0; }
-    }
-    @keyframes hBeam {
-      0% { transform: translateX(-320px); opacity: 0; }
-      14% { opacity: 1; }
-      86% { opacity: 1; }
-      100% { transform: translateX(1260px); opacity: 0; }
-    }
-    @keyframes hScroll {
-      0%, 100% { transform: translateY(0px); opacity: 0.78; }
-      50% { transform: translateY(2.5px); opacity: 1; }
-    }
-    @keyframes hTermGlow {
-      0%, 100% { stroke: #DDD8CE; }
-      50% { stroke: rgba(201,94,34,0.34); }
-    }
+    @keyframes hSonar { 0% { transform: scale(1); opacity: 0.65; } 80%, 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes hHalo { 0%, 100% { transform: scale(0.96); opacity: 0.65; } 50% { transform: scale(1.08); opacity: 1; } }
+    @keyframes hBreathe { 0%, 100% { transform: translateY(0px) scaleY(1); } 50% { transform: translateY(-4.5px) scaleY(1.012); } }
+    @keyframes hShadow { 0%, 100% { transform: scaleX(1); opacity: 0.10; } 50% { transform: scaleX(0.91); opacity: 0.072; } }
+    @keyframes hHeadTilt { 0%, 35%, 100% { transform: rotate(0deg); } 46%, 58% { transform: rotate(-2.2deg); } 72%, 82% { transform: rotate(1.4deg); } }
+    @keyframes hTail { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(6.5deg); } }
+    @keyframes hEarL { 0%, 78%, 100% { transform: rotate(0deg); } 82% { transform: rotate(-8deg); } 86% { transform: rotate(2.5deg); } 90% { transform: rotate(0deg); } }
+    @keyframes hEarR { 0%, 66%, 100% { transform: rotate(0deg); } 70% { transform: rotate(7deg); } 74% { transform: rotate(-1.5deg); } 78% { transform: rotate(0deg); } }
+    @keyframes hBlink { 0%, 40%, 44%, 47%, 50%, 88%, 92%, 100% { transform: scaleY(1); } 42%, 48.5%, 90% { transform: scaleY(0.08); } }
+    @keyframes hGlance { 0%, 28%, 68%, 100% { transform: translateX(0px); } 36%, 52% { transform: translateX(-1.8px); } 76%, 88% { transform: translateX(1.1px); } }
+    @keyframes hSpinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes hSpinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes hGemDrift { 0%, 100% { transform: translate(0px, 0px) rotate(0deg); } 25% { transform: translate(4px, -7px) rotate(3deg); } 50% { transform: translate(0px, -11px) rotate(0deg); } 75% { transform: translate(-4px, -5px) rotate(-3deg); } }
+    @keyframes hSpark { 0%, 100% { transform: scale(0.75) rotate(0deg); opacity: 0.45; } 50% { transform: scale(1.18) rotate(18deg); opacity: 1; } }
+    @keyframes hMote { 0% { transform: translateY(12px) translateX(0px); opacity: 0; } 20% { opacity: 0.72; } 55% { transform: translateY(-22px) translateX(5px); opacity: 0.55; } 100% { transform: translateY(-56px) translateX(-3px); opacity: 0; } }
+    @keyframes hCaret { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.18; } }
+    @keyframes hSheen { 0%, 42% { transform: translateX(-160px) skewX(-20deg); opacity: 0; } 52% { opacity: 1; } 72% { transform: translateX(420px) skewX(-20deg); opacity: 0; } 100% { transform: translateX(420px) skewX(-20deg); opacity: 0; } }
+    @keyframes hBeam { 0% { transform: translateX(-320px); opacity: 0; } 14% { opacity: 1; } 86% { opacity: 1; } 100% { transform: translateX(1260px); opacity: 0; } }
+    @keyframes hScroll { 0%, 100% { transform: translateY(0px); opacity: 0.78; } 50% { transform: translateY(2.5px); opacity: 1; } }
+    @keyframes hTermGlow { 0%, 100% { stroke: #DDD8CE; } 50% { stroke: rgba(201,94,34,0.34); } }
     @media (prefers-reduced-motion: reduce) {
       .dot-sonar, .halo-pulse, .fox-breathe, .fox-shadow, .fox-head, .fox-tail,
       .fox-ear-l, .fox-ear-r, .fox-blink, .fox-glance, .orbit-cw, .orbit-ccw,
       .gem-drift, .spark-twinkle, .mote-1, .mote-2, .mote-3, .mote-4,
-      .caret-smooth, .word-sheen, .beam-move, .scroll-bob, .term-glow {
-        animation: none !important;
-      }
+      .caret-smooth, .word-sheen, .beam-move, .scroll-bob, .term-glow { animation: none !important; }
     }
   </style>
 
@@ -218,7 +140,6 @@
     <rect width="1200" height="390" fill="url(#h-glow-o-light)" />
     <rect width="1200" height="390" fill="url(#h-glow-v-light)" />
 
-    <!-- Top editorial chrome -->
     <line x1="0" y1="62" x2="1200" y2="62" stroke="#E8E4DC" stroke-width="1" />
     <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="2.2">
       <polygon points="56,37 62,22 69,31 76,22 82,37 69,43" fill="#C95E22" />
@@ -228,39 +149,26 @@
       <text x="208" y="36" fill="#7A7784" font-size="11">INDEPENDENT DEVELOPER · INDIA</text>
     </g>
 
-    <!-- Live status pill with sonar ripple -->
-    <g transform="translate(966, 19)">
-      <rect width="178" height="26" rx="13" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
+    <g transform="translate(962, 19)">
+      <rect width="182" height="26" rx="13" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
       <circle class="dot-sonar" cx="16" cy="13" r="4" fill="#C95E22" />
       <circle cx="16" cy="13" r="3.6" fill="#C95E22" />
       <text x="31" y="17" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#4B4A54">ACTIVE · DEC 2026</text>
     </g>
 
     <text x="58" y="114" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="2.8" fill="#C95E22">00  //  HELLO, INTERNET</text>
-
-    <!-- Editorial headline with silky diagonal light glint -->
     <text x="54" y="182" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="800" letter-spacing="-2.6" fill="url(#h-word-light)">Harshu.</text>
     <g clip-path="url(#h-word-clip-light)">
       <rect class="word-sheen" x="50" y="112" width="110" height="90" fill="url(#h-sheen-light)" />
     </g>
-
     <text x="58" y="216" font-family="'Georgia', 'Iowan Old Style', 'Times New Roman', serif" font-style="italic" font-size="22" fill="#4B4A54">&#8220;breaking things until they work.&#8221;</text>
 
-    <!-- Animated typing terminal strip (smooth spline + synced breathing caret) -->
     <g>
       <rect class="term-glow" x="58" y="236" width="528" height="36" rx="8" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" />
       <text x="74" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700" fill="#C95E22">&#62;</text>
-
-      <g clip-path="url(#h-type-1-light)">
-        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">shipping local-first tools &amp; full-stack apps</text>
-      </g>
-      <g clip-path="url(#h-type-2-light)">
-        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">experimenting with 3d web &amp; edge workers</text>
-      </g>
-      <g clip-path="url(#h-type-3-light)">
-        <text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">disappearing into projects until they work</text>
-      </g>
-
+      <g clip-path="url(#h-type-1-light)"><text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">shipping local-first tools &amp; full-stack apps</text></g>
+      <g clip-path="url(#h-type-2-light)"><text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">experimenting with 3d web &amp; edge workers</text></g>
+      <g clip-path="url(#h-type-3-light)"><text x="94" y="259" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" fill="#141417">disappearing into projects until they work</text></g>
       <rect class="caret-smooth" x="94" y="246.5" width="7.5" height="16" rx="2" fill="#C95E22">
         <animate attributeName="x" dur="13.5s" repeatCount="indefinite"
           calcMode="spline"
@@ -271,68 +179,44 @@
     </g>
 
     <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" fill="#7A7784">
-      <text x="58" y="328" fill="#4B4A54">@preetox</text>
-      <text x="130" y="328" fill="#B5B1BA">·</text>
-      <text x="148" y="328">10 repos (2 public)</text>
-      <text x="294" y="328" fill="#B5B1BA">·</text>
-      <text x="312" y="328">175 contributions in 2026</text>
-      <text x="498" y="328" fill="#B5B1BA">·</text>
-      <text x="516" y="328">est. Jan 2026</text>
+      <text x="58" y="328" fill="#4B4A54">@preetox</text><text x="130" y="328" fill="#B5B1BA">·</text><text x="148" y="328">12 repos (4 public)</text><text x="302" y="328" fill="#B5B1BA">·</text><text x="320" y="328">184 contributions (12m)</text><text x="514" y="328" fill="#B5B1BA">·</text><text x="532" y="328">est. Jan 2026</text>
     </g>
 
-    <!-- Right-side Original Animated Geometric Fox Stage -->
     <g>
       <circle class="halo-pulse" cx="942" cy="212" r="142" fill="url(#h-halo-light)" />
-      <g class="orbit-ccw">
-        <circle cx="942" cy="212" r="130" fill="none" stroke="#DDD8CE" stroke-width="1" stroke-dasharray="3 8" opacity="0.72" />
-      </g>
+      <g class="orbit-ccw"><circle cx="942" cy="212" r="130" fill="none" stroke="#DDD8CE" stroke-width="1" stroke-dasharray="3 8" opacity="0.72" /></g>
       <g class="orbit-cw">
         <circle cx="942" cy="212" r="108" fill="none" stroke="#C95E22" stroke-width="1.2" opacity="0.30" stroke-dasharray="34 185 14 130" stroke-linecap="round" />
         <circle cx="1050" cy="212" r="4" fill="#E07234" />
         <circle cx="834" cy="212" r="2.8" fill="#6D54D8" opacity="0.9" />
       </g>
       <circle cx="942" cy="212" r="88" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1" opacity="0.94" />
-
-      <!-- Ambient drifting ember motes -->
       <circle class="mote-1" cx="852" cy="252" r="2.1" fill="#E07234" />
       <circle class="mote-2" cx="1032" cy="240" r="1.8" fill="#6D54D8" />
       <circle class="mote-3" cx="878" cy="176" r="1.5" fill="#A8811C" />
       <circle class="mote-4" cx="1018" cy="182" r="1.9" fill="#C95E22" />
-
-      <!-- Synchronized breathing ground shadow -->
       <ellipse class="fox-shadow" cx="944" cy="285" rx="64" ry="7.5" fill="#000000" />
-
-      <!-- Floating code-diamond crystal -->
       <g transform="translate(812, 118)">
         <g class="gem-drift">
           <polygon points="18,0 34,18 18,36 2,18" fill="#F4F1EB" stroke="#6D54D8" stroke-width="1.3" />
           <path d="M13 13 L8 18 L13 23 M23 13 L28 18 L23 23" fill="none" stroke="#6D54D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
         </g>
       </g>
-
-      <!-- Twinkling ember spark -->
       <g transform="translate(1062, 128)">
-        <g class="spark-twinkle">
-          <path d="M8,0 L10,6 L16,8 L10,10 L8,16 L6,10 L0,8 L6,6 Z" fill="#E07234" />
-        </g>
+        <g class="spark-twinkle"><path d="M8,0 L10,6 L16,8 L10,10 L8,16 L6,10 L0,8 L6,6 Z" fill="#E07234" /></g>
       </g>
-
-      <!-- Original Editorial Geometric Fox -->
       <g class="fox-breathe">
         <g class="fox-tail">
           <path d="M982,272 C1022,274 1054,244 1044,205 C1038,184 1020,174 1004,174 C1018,194 1018,224 996,248 Z" fill="url(#h-fox-tail-light)" />
           <path d="M1044,205 C1038,184 1020,174 1004,174 C1010,183 1014,193 1014,204 C1024,208 1036,208 1044,205 Z" fill="#FBF7F0" />
           <path d="M1004,174 C1012,184 1014,194 1014,204 L1026,196 Z" fill="#E5DDD0" opacity="0.55" />
         </g>
-
         <polygon points="894,284 912,208 968,208 988,284" fill="url(#h-fox-body-light)" />
         <polygon points="940,208 968,208 988,284 950,284" fill="#AB4B18" opacity="0.45" />
         <polygon points="914,212 940,212 954,258 940,278 920,256" fill="#FBF7F0" />
         <polygon points="940,212 954,258 940,278" fill="#E5DDD0" opacity="0.5" />
         <rect x="908" y="276" width="22" height="10" rx="5" fill="#5A3324" />
         <rect x="938" y="276" width="22" height="10" rx="5" fill="#5A3324" />
-
-        <!-- Subtle curious head tilt -->
         <g transform="translate(0, 2)">
           <g class="fox-head">
             <g class="fox-ear-l">
@@ -351,31 +235,20 @@
             <polygon points="922,208 938,208 930,219" fill="#1C1A1F" />
             <circle cx="927" cy="211" r="1.5" fill="#FFFFFF" opacity="0.55" />
             <g class="fox-glance">
-              <g class="fox-blink">
-                <ellipse cx="908" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" />
-                <circle cx="909.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.92" />
-              </g>
-              <g class="fox-blink">
-                <ellipse cx="950" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" />
-                <circle cx="951.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.92" />
-              </g>
+              <g class="fox-blink"><ellipse cx="908" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" /><circle cx="909.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.92" /></g>
+              <g class="fox-blink"><ellipse cx="950" cy="180" rx="4.2" ry="5.2" fill="#1C1A1F" /><circle cx="951.5" cy="178" r="1.6" fill="#FFFFFF" opacity="0.92" /></g>
             </g>
           </g>
         </g>
       </g>
-
       <text x="942" y="328" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#7A7784">FIG. 01 — FOX.IDLE()</text>
     </g>
 
-    <!-- Bottom traveling ember beam -->
     <line x1="0" y1="364" x2="1200" y2="364" stroke="#E8E4DC" stroke-width="1" />
     <rect class="beam-move" x="0" y="362.5" width="280" height="2.5" fill="url(#h-beam-light)" />
     <rect x="0" y="364" width="1200" height="26" fill="#EFECE5" opacity="0.55" />
     <text x="58" y="381" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#7A7784">INDEX: 01 ABOUT  ·  02 WORK  ·  03 BUILDING  ·  04 STACK  ·  05 JOURNEY  ·  06 ACTIVITY  ·  07 CONNECT</text>
-    <g class="scroll-bob">
-      <text x="1142" y="381" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#C95E22">SCROLL &#8595;</text>
-    </g>
+    <g class="scroll-bob"><text x="1142" y="381" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#C95E22">SCROLL &#8595;</text></g>
   </g>
-
   <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="21.5" fill="none" stroke="url(#h-border-light)" stroke-width="1.5" />
 </svg>

@@ -63,7 +63,7 @@
     <rect x="0" y="0" width="1000" height="2.5" fill="url(#p-top-nf-light)" />
     <rect class="p-edge-nf" x="0" y="0" width="190" height="2.5" fill="url(#p-sheen-nf-light)" />
 
-    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#BA4539">05</text>
+    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#BA4539">06</text>
     <g transform="translate(76, 27)">
       <rect width="114" height="21" rx="10.5" fill="#F4F1EA" stroke="#DDD8CE" stroke-width="1" />
       <circle class="s-sonar-nf" cx="11" cy="10.5" r="3" fill="#BA4539" />

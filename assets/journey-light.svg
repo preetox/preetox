@@ -1,107 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="2026 Build Timeline from January to December">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 258" width="1200" height="258" role="img" aria-label="Build Timeline for @preetox">
   <defs>
     <linearGradient id="j-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7A7784" stop-opacity="0.5" />
-      <stop offset="28%" stop-color="#BA4539" />
-      <stop offset="50%" stop-color="#6D54D8" />
-      <stop offset="72%" stop-color="#C27512" />
-      <stop offset="100%" stop-color="#E07234" />
+      <stop offset="22%" stop-color="#BA4539" />
+      <stop offset="40%" stop-color="#6D54D8" />
+      <stop offset="58%" stop-color="#C27512" />
+      <stop offset="80%" stop-color="#E07234" />
+      <stop offset="100%" stop-color="#0284C7" />
     </linearGradient>
     <linearGradient id="j-pulse-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#C95E22" stop-opacity="0" />
       <stop offset="55%" stop-color="#E07234" stop-opacity="1" />
-      <stop offset="100%" stop-color="#6D54D8" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="j-clip-light">
-      <rect x="0" y="0" width="1200" height="258" rx="16" />
-    </clipPath>
+    <clipPath id="j-clip-light"><rect x="0" y="0" width="1200" height="258" rx="16" /></clipPath>
   </defs>
   <style>
     .j-ring { animation: jRing 6.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; transform-box: fill-box; transform-origin: center; }
     .j-node { animation: jNode 6.8s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: center; }
     .j-travel { animation: jTravel 6.8s cubic-bezier(0.37, 0, 0.63, 1) infinite; }
     .j-next { animation: jNext 2.6s cubic-bezier(0.37, 0, 0.63, 1) infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes jRing {
-      0% { transform: scale(0.7); opacity: 0.65; }
-      24%, 100% { transform: scale(2.4); opacity: 0; }
-    }
-    @keyframes jNode {
-      0%, 100% { transform: scale(1); }
-      8% { transform: scale(1.28); }
-      20% { transform: scale(1); }
-    }
-    @keyframes jTravel {
-      0% { transform: translateX(-20px); opacity: 0; }
-      8% { opacity: 1; }
-      72% { transform: translateX(940px); opacity: 1; }
-      86%, 100% { transform: translateX(1010px); opacity: 0; }
-    }
-    @keyframes jNext {
-      0%, 100% { transform: scale(1); opacity: 0.5; }
-      50% { transform: scale(1.6); opacity: 1; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .j-ring, .j-node, .j-travel, .j-next { animation: none !important; }
-    }
+    @keyframes jRing { 0% { transform: scale(0.7); opacity: 0.65; } 24%, 100% { transform: scale(2.4); opacity: 0; } }
+    @keyframes jNode { 0%, 100% { transform: scale(1); } 8% { transform: scale(1.28); } 20% { transform: scale(1); } }
+    @keyframes jTravel { 0% { transform: translateX(-20px); opacity: 0; } 8% { opacity: 1; } 72% { transform: translateX(940px); opacity: 1; } 86%, 100% { transform: translateX(1010px); opacity: 0; } }
+    @keyframes jNext { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(1.6); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .j-ring, .j-node, .j-travel, .j-next { animation: none !important; } }
   </style>
   <g clip-path="url(#j-clip-light)">
     <rect width="1200" height="258" fill="#FFFFFF" />
-    <text x="36" y="32" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#7A7784">BUILD TIMELINE · 2026 (ACTUAL REPO CREATION DATES)</text>
-    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#C95E22">10 REPOS IN 1 YEAR</text>
-    <line x1="96" y1="130" x2="1104" y2="130" stroke="#DDD8CE" stroke-width="2" />
-    <line x1="96" y1="130" x2="1056" y2="130" stroke="url(#j-line-light)" stroke-width="2.4" />
+    <text x="36" y="32" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#7A7784">BUILD TIMELINE · AUTO-SYNCED REPO MILESTONES</text>
+    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#0284C7">12 REPOS TOTAL</text>
+    <line x1="90" y1="130" x2="1104" y2="130" stroke="#DDD8CE" stroke-width="2" />
+    <line x1="90" y1="130" x2="1050" y2="130" stroke="url(#j-line-light)" stroke-width="2.4" />
     <rect class="j-travel" x="0" y="128.2" width="140" height="3.6" rx="1.8" fill="url(#j-pulse-light)" />
     
     <g>
-      <line x1="96" y1="130" x2="96" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="96" cy="130" r="10" fill="#7A7784" opacity="0" class="j-ring" style="animation-delay:0.00s" />
-      <circle cx="96" cy="130" r="5.8" fill="#FFFFFF" stroke="#7A7784" stroke-width="2.2" class="j-node" style="animation-delay:0.00s" />
-      <text x="96" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#7A7784">JAN 09</text>
-      <text x="96" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">Account born</text>
-      <text x="96" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">joined @preetox</text>
+      <line x1="90" y1="130" x2="90" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="90" cy="130" r="10" fill="#7A7784" opacity="0" class="j-ring" style="animation-delay:0.00s" />
+      <circle cx="90" cy="130" r="5.8" fill="#FFFFFF" stroke="#7A7784" stroke-width="2.2" class="j-node" style="animation-delay:0.00s" />
+      <text x="90" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#7A7784">JAN 09</text>
+      <text x="90" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">Account born</text>
+      <text x="90" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">joined @preetox</text>
     </g>
     <g>
-      <line x1="288" y1="130" x2="288" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="288" cy="130" r="10" fill="#BA4539" opacity="0" class="j-ring" style="animation-delay:0.88s" />
-      <circle cx="288" cy="130" r="5.8" fill="#FFFFFF" stroke="#BA4539" stroke-width="2.2" class="j-node" style="animation-delay:0.88s" />
-      <text x="288" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#BA4539">NOV 23</text>
-      <text x="288" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">NETFOX</text>
-      <text x="288" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">streaming discovery</text>
+      <line x1="250" y1="130" x2="250" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="250" cy="130" r="10" fill="#BA4539" opacity="0" class="j-ring" style="animation-delay:0.73s" />
+      <circle cx="250" cy="130" r="5.8" fill="#FFFFFF" stroke="#BA4539" stroke-width="2.2" class="j-node" style="animation-delay:0.73s" />
+      <text x="250" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#BA4539">NOV 23</text>
+      <text x="250" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">NETFOX</text>
+      <text x="250" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">streaming discovery</text>
     </g>
     <g>
-      <line x1="480" y1="130" x2="480" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="480" cy="130" r="10" fill="#6D54D8" opacity="0" class="j-ring" style="animation-delay:1.76s" />
-      <circle cx="480" cy="130" r="5.8" fill="#FFFFFF" stroke="#6D54D8" stroke-width="2.2" class="j-node" style="animation-delay:1.76s" />
-      <text x="480" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#6D54D8">DEC 03</text>
-      <text x="480" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">WIIMI</text>
-      <text x="480" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">social deduction</text>
+      <line x1="410" y1="130" x2="410" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="410" cy="130" r="10" fill="#6D54D8" opacity="0" class="j-ring" style="animation-delay:1.47s" />
+      <circle cx="410" cy="130" r="5.8" fill="#FFFFFF" stroke="#6D54D8" stroke-width="2.2" class="j-node" style="animation-delay:1.47s" />
+      <text x="410" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#6D54D8">DEC 03</text>
+      <text x="410" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">WIIMI</text>
+      <text x="410" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">social deduction</text>
     </g>
     <g>
-      <line x1="672" y1="130" x2="672" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="672" cy="130" r="10" fill="#C27512" opacity="0" class="j-ring" style="animation-delay:2.64s" />
-      <circle cx="672" cy="130" r="5.8" fill="#FFFFFF" stroke="#C27512" stroke-width="2.2" class="j-node" style="animation-delay:2.64s" />
-      <text x="672" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#C27512">DEC 18</text>
-      <text x="672" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">FoxServe</text>
-      <text x="672" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">restaurant SaaS</text>
+      <line x1="570" y1="130" x2="570" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="570" cy="130" r="10" fill="#C27512" opacity="0" class="j-ring" style="animation-delay:2.20s" />
+      <circle cx="570" cy="130" r="5.8" fill="#FFFFFF" stroke="#C27512" stroke-width="2.2" class="j-node" style="animation-delay:2.20s" />
+      <text x="570" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#C27512">DEC 18</text>
+      <text x="570" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">FoxServe</text>
+      <text x="570" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">restaurant SaaS</text>
     </g>
     <g>
-      <line x1="864" y1="130" x2="864" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="864" cy="130" r="10" fill="#A8811C" opacity="0" class="j-ring" style="animation-delay:3.52s" />
-      <circle cx="864" cy="130" r="5.8" fill="#FFFFFF" stroke="#A8811C" stroke-width="2.2" class="j-node" style="animation-delay:3.52s" />
-      <text x="864" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#A8811C">DEC 22</text>
-      <text x="864" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">Unwrapd</text>
-      <text x="864" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">3D gifting village</text>
+      <line x1="730" y1="130" x2="730" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="730" cy="130" r="10" fill="#A8811C" opacity="0" class="j-ring" style="animation-delay:2.93s" />
+      <circle cx="730" cy="130" r="5.8" fill="#FFFFFF" stroke="#A8811C" stroke-width="2.2" class="j-node" style="animation-delay:2.93s" />
+      <text x="730" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#A8811C">DEC 22</text>
+      <text x="730" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">Unwrapd</text>
+      <text x="730" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">3D gifting village</text>
     </g>
     <g>
-      <line x1="1056" y1="130" x2="1056" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
-      <circle cx="1056" cy="130" r="10" fill="#C95E22" opacity="0" class="j-ring" style="animation-delay:4.40s" />
-      <circle cx="1056" cy="130" r="5.8" fill="#FFFFFF" stroke="#C95E22" stroke-width="2.2" class="j-node" style="animation-delay:4.40s" />
-      <text x="1056" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#C95E22">DEC 25</text>
-      <text x="1056" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#141417">Open Source</text>
-      <text x="1056" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#7A7784">FOXCODE &amp; FREEVERSE</text>
+      <line x1="890" y1="130" x2="890" y2="160" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="890" cy="130" r="10" fill="#C95E22" opacity="0" class="j-ring" style="animation-delay:3.67s" />
+      <circle cx="890" cy="130" r="5.8" fill="#FFFFFF" stroke="#C95E22" stroke-width="2.2" class="j-node" style="animation-delay:3.67s" />
+      <text x="890" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#C95E22">DEC 25</text>
+      <text x="890" y="198" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">Open Source</text>
+      <text x="890" y="214" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">FOXCODE &amp; FREEVERSE</text>
     </g>
-    <circle class="j-next" cx="1096" cy="130" r="3" fill="#C95E22" />
-    <text x="1128" y="133.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" fill="#C95E22">NEXT?</text>
+    <g>
+      <line x1="1050" y1="130" x2="1050" y2="100" stroke="#DDD8CE" stroke-width="1.2" />
+      <circle cx="1050" cy="130" r="10" fill="#0284C7" opacity="0" class="j-ring" style="animation-delay:4.40s" />
+      <circle cx="1050" cy="130" r="5.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.2" class="j-node" style="animation-delay:4.40s" />
+      <text x="1050" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#0284C7">DEC 31</text>
+      <text x="1050" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#141417">PXL3D</text>
+      <text x="1050" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#7A7784">3D particle engine</text>
+    </g>
+    <circle class="j-next" cx="1096" cy="130" r="3" fill="#0284C7" />
+    <text x="1128" y="133.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" fill="#0284C7">NEXT?</text>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="256.5" rx="15.5" fill="none" stroke="#DDD8CE" stroke-width="1.2" />
 </svg>

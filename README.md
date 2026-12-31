@@ -1,7 +1,7 @@
 <!--
   PRE3TOX — Harshu's GitHub Profile
-  Self-contained dual-theme SVG artwork + GitHub-safe Markdown/HTML.
-  All metrics and project details verified directly from github.com/preetox.
+  Self-contained dual-theme animated SVG artwork + GitHub-safe Markdown/HTML.
+  Live stats, heatmap, journey count & public repo index auto-sync via GitHub Actions.
 -->
 
 <div align="center">
@@ -65,7 +65,7 @@
 
 > **Hey, I'm Harshu.** I build software, experiment with ideas and occasionally disappear into projects until they work.
 
-I'm an independent developer based in India building under **`PRE3TOX`** (`@preetox`). Most of my days jump between local-first developer tools, full-stack web platforms, multiplayer experiments, and interactive 3D things that probably didn't *need* to be 3D — I just wanted to see if I could make them feel alive.
+I'm an independent developer based in India building under **`PRE3TOX`** (`@preetox`). Most of my days jump between local-first developer tools, GPU-powered creative engines, full-stack web platforms, multiplayer experiments, and interactive 3D things that probably didn't *need* to be 3D — I just wanted to see if I could make them feel alive.
 
 <table>
   <tr>
@@ -75,7 +75,7 @@ I'm an independent developer based in India building under **`PRE3TOX`** (`@pree
     </td>
     <td width="33%" valign="top">
       <strong>End-to-end builder</strong><br />
-      <sub>From Postgres RLS migrations and edge workers to Electron shells, 3D scenes, and tiny SVG details.</sub>
+      <sub>From Postgres RLS migrations and WebGL2 shaders to Electron shells, 3D scenes, and tiny SVG details.</sub>
     </td>
     <td width="33%" valign="top">
       <strong>Honest craft</strong><br />
@@ -94,7 +94,7 @@ I'm an independent developer based in India building under **`PRE3TOX`** (`@pree
 
 ### <code>02</code> &nbsp; Featured work
 
-Six projects that define how I think and build. Click any card to jump to its repository, or open its dossier below for exact stack details and honest status notes.
+Seven projects that define how I think and build. Click any card to jump to its repository, or open its dossier below for exact stack details and honest status notes.
 
 <sub><em>Note: Repositories marked <strong>Private</strong> currently link directly to GitHub for authorized collaborators; public open-source repos are open to everyone.</em></sub>
 
@@ -125,7 +125,33 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 <br />
 
-<!-- 02 / FoxServe -->
+<!-- 02 / PXL3D -->
+<a href="https://github.com/preetox/pxl3d">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-pxl3d-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proj-pxl3d-light.svg" />
+    <img src="./assets/proj-pxl3d-dark.svg" alt="PXL3D — Open-source 3D particle engine and creative studio" width="100%" />
+  </picture>
+</a>
+
+<details>
+  <summary><code>+&nbsp;dossier</code> &nbsp; <strong>PXL3D</strong> — GPU engine, studio &amp; live demo</summary>
+  <blockquote>
+    <em>"Turn Pixels Into Dimensions."</em> Turn any photo into interactive 3D particles right in your browser — no accounts, no server uploads, no tracking. Everything runs locally on your GPU.
+  </blockquote>
+  <ul>
+    <li><strong>Creative Studio (<code>apps/studio</code>):</strong> <em>Simple mode</em> for fast presets, depth, color, and hover reactions; <em>Advanced mode</em> with <strong>14 particle generators</strong>, custom depth maps, <strong>18 shader effects</strong>, morphing, timeline keyframes, local audio reactivity, and PNG/GIF/WebM export.</li>
+    <li><strong>Reusable Engine (<code>@pxl3d/engine</code>):</strong> Framework-independent Three.js + WebGL2 + custom GLSL engine supporting up to <strong>1,000,000 particles</strong> on Ultra quality with automatic GPU force-field fallback above 65k.</li>
+    <li><strong>Modular pnpm monorepo:</strong> Off-main-thread Web Worker image processing, portable <code>.pxl3d</code> ZIP project archives (Zod-validated), IndexedDB autosave, plus standalone <code>presets</code>, <code>effects</code>, and <code>animation</code> packages.</li>
+    <li><strong>Verified stack:</strong> TypeScript, Three.js, WebGL2, GLSL, React 18, Vite 6, Tailwind CSS, Zustand, pnpm, Vitest.</li>
+    <li><strong>Status &amp; license:</strong> Public &middot; MIT &middot; Live at <a href="https://pxl3d.pxl3d.workers.dev">pxl3d.pxl3d.workers.dev</a>.</li>
+  </ul>
+  <p>&#8594; <a href="https://github.com/preetox/pxl3d"><strong>github.com/preetox/pxl3d</strong></a> &nbsp;&middot;&nbsp; <a href="https://pxl3d.pxl3d.workers.dev">Live Studio</a></p>
+</details>
+
+<br />
+
+<!-- 03 / FoxServe -->
 <a href="https://github.com/preetox/fox-serve">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-foxserve-dark.svg" />
@@ -150,7 +176,7 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 <br />
 
-<!-- 03 / WIIMI -->
+<!-- 04 / WIIMI -->
 <a href="https://github.com/preetox/wiimi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-wiimi-dark.svg" />
@@ -174,7 +200,7 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 <br />
 
-<!-- 04 / FREEVERSE -->
+<!-- 05 / FREEVERSE -->
 <a href="https://github.com/preetox/freeverse">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-freeverse-dark.svg" />
@@ -199,7 +225,7 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 <br />
 
-<!-- 05 / NETFOX -->
+<!-- 06 / NETFOX -->
 <a href="https://github.com/preetox/NETFOX">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-netfox-dark.svg" />
@@ -224,7 +250,7 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 <br />
 
-<!-- 06 / Unwrapd -->
+<!-- 07 / Unwrapd -->
 <a href="https://github.com/preetox/unwrapd">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-unwrapd-dark.svg" />
@@ -247,6 +273,22 @@ Six projects that define how I think and build. Click any card to jump to its re
   <p>&#8594; <a href="https://github.com/preetox/unwrapd"><strong>github.com/preetox/unwrapd</strong></a> <em>(private)</em></p>
 </details>
 
+<br />
+
+<details open>
+  <summary><code>+&nbsp;auto-synced</code> &nbsp; <strong>All public repositories</strong> — updates automatically when new repos or commits land</summary>
+  <br />
+
+<!-- AUTO-REPOS:START -->
+| Repository | Description | Language | Stars | Updated |
+| :--- | :--- | :--- | ---: | :--- |
+| [**`pxl3d`**](https://github.com/preetox/pxl3d) | Open-Source 3D Particle Engine & Creative Studio — Turn Pixels Into Dimensions. | `TypeScript` | 0 | `2026-12-31` |
+| [**`freeverse`**](https://github.com/preetox/freeverse) | FREEVERSE — The internet has more to offer. Find it. Open-source directory of verified free t… | `JavaScript` | 1 | `2026-12-25` |
+| [**`foxcode`**](https://github.com/preetox/foxcode) | FOXCODE — Free, open-source, local-first autonomous AI development environment. Your AI. Your… | `TypeScript` | 2 | `2026-12-25` |
+<!-- AUTO-REPOS:END -->
+
+</details>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
@@ -257,14 +299,14 @@ Six projects that define how I think and build. Click any card to jump to its re
 
 ### <code>03</code> &nbsp; Currently building
 
-What has been moving in my editor during the last stretch of December 2026:
+What has been moving in my editor heading into the end of 2026:
 
 | Project | Focus right now | State |
 | :--- | :--- | :--- |
-| **[NETFOX](https://github.com/preetox/NETFOX)** | Most recent push (`Dec 29`) — refining discovery, playback flow &amp; multi-surface wrappers | Active WIP |
+| **[PXL3D](https://github.com/preetox/pxl3d)** | Brand-new WebGL2 3D particle engine &amp; creative studio (`Dec 31`) | Shipping |
+| **[NETFOX](https://github.com/preetox/NETFOX)** | Active commits through `Dec 31` — discovery, playback flow &amp; multi-surface wrappers | Active WIP |
 | **[WIIMI](https://github.com/preetox/wiimi)** | Hardening multiplayer rooms, social layer &amp; moving from mocked checks to live deployment | Active WIP |
 | **[Unwrapd](https://github.com/preetox/unwrapd)** | Phase 3 festive centerpieces &amp; interactive snowy village polish | Shipping |
-| **Personal Website** | Experimental site built with Next.js 16, Three.js, GSAP, Lenis &amp; Cloudflare | Private lab |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -283,6 +325,7 @@ Only the tools that actually appear in my repositories — no inflated logo wall
   <img src="https://img.shields.io/badge/TypeScript-18181F?style=flat-square&logo=typescript&logoColor=E07A3F" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-18181F?style=flat-square&logo=javascript&logoColor=F4B860" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PostgreSQL_%2F_PL%2FpgSQL-18181F?style=flat-square&logo=postgresql&logoColor=9B87F5" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/GLSL_Shaders-18181F?style=flat-square&logo=opengl&logoColor=38BDF8" alt="GLSL" />
   <img src="https://img.shields.io/badge/HTML5-18181F?style=flat-square&logo=html5&logoColor=E07A3F" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-18181F?style=flat-square&logo=css3&logoColor=5B9BD5" alt="CSS3" />
   <img src="https://img.shields.io/badge/Python-18181F?style=flat-square&logo=python&logoColor=3BB584" alt="Python" />
@@ -294,8 +337,9 @@ Only the tools that actually appear in my repositories — no inflated logo wall
   <img src="https://img.shields.io/badge/React_18%2F19-18181F?style=flat-square&logo=react&logoColor=9B87F5" alt="React" />
   <img src="https://img.shields.io/badge/Vite-18181F?style=flat-square&logo=vite&logoColor=E39B38" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-18181F?style=flat-square&logo=tailwindcss&logoColor=3BB584" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Three.js_%2F_R3F-18181F?style=flat-square&logo=threedotjs&logoColor=F4F2ED" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Three.js_%2F_WebGL2-18181F?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="Three.js & WebGL2" />
   <img src="https://img.shields.io/badge/Framer_Motion-18181F?style=flat-square&logo=framer&logoColor=9B87F5" alt="Motion" />
+  <img src="https://img.shields.io/badge/Zustand-18181F?style=flat-square&logo=react&logoColor=E39B38" alt="Zustand" />
   <img src="https://img.shields.io/badge/Monaco_Editor-18181F?style=flat-square&logo=visualstudiocode&logoColor=5B9BD5" alt="Monaco Editor" />
 </p>
 
@@ -310,9 +354,10 @@ Only the tools that actually appear in my repositories — no inflated logo wall
 </p>
 
 <p>
-  <strong>Desktop, Mobile &amp; Testing</strong><br />
+  <strong>Desktop, Mobile &amp; Tooling</strong><br />
   <img src="https://img.shields.io/badge/Electron-18181F?style=flat-square&logo=electron&logoColor=9B87F5" alt="Electron" />
   <img src="https://img.shields.io/badge/Capacitor_Android-18181F?style=flat-square&logo=capacitor&logoColor=5B9BD5" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/pnpm-18181F?style=flat-square&logo=pnpm&logoColor=E39B38" alt="pnpm" />
   <img src="https://img.shields.io/badge/Vitest-18181F?style=flat-square&logo=vitest&logoColor=3BB584" alt="Vitest" />
   <img src="https://img.shields.io/badge/Playwright-18181F?style=flat-square&logo=playwright&logoColor=3BB584" alt="Playwright" />
 </p>
@@ -330,7 +375,7 @@ Only the tools that actually appear in my repositories — no inflated logo wall
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg" />
-  <img src="./assets/journey-dark.svg" alt="2026 Build Timeline — from joining GitHub in January to shipping FOXCODE and FREEVERSE in December" width="100%" />
+  <img src="./assets/journey-dark.svg" alt="Build Timeline — auto-synced milestones from January through December 2026" width="100%" />
 </picture>
 
 <picture>
@@ -343,69 +388,79 @@ Only the tools that actually appear in my repositories — no inflated logo wall
 
 ### <code>06</code> &nbsp; Activity &amp; genuine stats
 
-Everything below is pulled directly from the GitHub GraphQL &amp; REST API — **no fabricated streaks, no inflated metrics, and no flaky third-party image proxies.**
+Everything below is pulled directly from the GitHub GraphQL &amp; REST API and **auto-updated every 6 hours via GitHub Actions** — no fabricated streaks, no inflated metrics, and no flaky third-party image proxies.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-  <img src="./assets/activity-dark.svg" alt="Genuine GitHub activity heatmap, stats and language breakdown for preetox" width="100%" />
+  <img src="./assets/activity-dark.svg" alt="Genuine auto-synced GitHub activity heatmap, stats and language breakdown for preetox" width="100%" />
 </picture>
 
 <details>
-  <summary><code>+&nbsp;breakdown</code> &nbsp; Exact public vs. total numbers (Snapshot: Dec 29, 2026)</summary>
-  <br />
-  <table>
-    <thead>
-      <tr>
-        <th align="left">Metric</th>
-        <th align="right">Value</th>
-        <th align="left">Context</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Account created</td>
-        <td align="right"><code>2026-01-09</code></td>
-        <td><code>@preetox</code> (display name: <code>PRE3TOX</code>)</td>
-      </tr>
-      <tr>
-        <td>Total contributions</td>
-        <td align="right"><strong>175</strong></td>
-        <td>11 public commits &middot; 1 PR &middot; 160 private contributions</td>
-      </tr>
-      <tr>
-        <td>Active days</td>
-        <td align="right"><strong>23</strong></td>
-        <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 154</td>
-      </tr>
-      <tr>
-        <td>Current / longest streak</td>
-        <td align="right"><strong>12 days</strong></td>
-        <td>Dec 18 – Dec 29, 2026</td>
-      </tr>
-      <tr>
-        <td>Peak single day</td>
-        <td align="right"><strong>26</strong></td>
-        <td><code>2026-12-21</code></td>
-      </tr>
-      <tr>
-        <td>Repositories</td>
-        <td align="right"><strong>10</strong></td>
-        <td>2 public (<code>foxcode</code>, <code>freeverse</code>) &middot; 8 private (before profile repo)</td>
-      </tr>
-      <tr>
-        <td>Stars received</td>
-        <td align="right"><strong>8</strong></td>
-        <td>3 on public repos &middot; 5 on private repos</td>
-      </tr>
-      <tr>
-        <td>Followers / Following</td>
-        <td align="right"><strong>2 / 2</strong></td>
-        <td>Small corner of the internet, deliberately built</td>
-      </tr>
-    </tbody>
-  </table>
+  <summary><code>+&nbsp;breakdown</code> &nbsp; Exact numbers (auto-synced)</summary>
+
+<!-- AUTO-STATS:START -->
+<br />
+<table>
+  <thead>
+    <tr>
+      <th align="left">Metric</th>
+      <th align="right">Value</th>
+      <th align="left">Context</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Account created</td>
+      <td align="right"><code>2026-01-09</code></td>
+      <td><code>@preetox</code> (display name: <code>PRE3TOX</code>)</td>
+    </tr>
+    <tr>
+      <td>Total contributions (12m)</td>
+      <td align="right"><strong>184</strong></td>
+      <td>17 public commits &middot; 1 PR &middot; 161 private contributions</td>
+    </tr>
+    <tr>
+      <td>Active days</td>
+      <td align="right"><strong>25</strong></td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 163</td>
+    </tr>
+    <tr>
+      <td>Current / longest streak</td>
+      <td align="right"><strong>14d / 14d</strong></td>
+      <td>Dec 18–Dec 31</td>
+    </tr>
+    <tr>
+      <td>Peak single day</td>
+      <td align="right"><strong>26</strong></td>
+      <td><code>2026-12-21</code></td>
+    </tr>
+    <tr>
+      <td>Repositories</td>
+      <td align="right"><strong>12</strong></td>
+      <td>4 public &middot; 8 private (incl. profile repo)</td>
+    </tr>
+    <tr>
+      <td>Stars received</td>
+      <td align="right"><strong>8</strong></td>
+      <td>3 on public repos &middot; 5 on private repos</td>
+    </tr>
+    <tr>
+      <td>Followers / Following</td>
+      <td align="right"><strong>2 / 2</strong></td>
+      <td>Auto-synced <code>2026-12-31 06:03 UTC</code></td>
+    </tr>
+  </tbody>
+</table>
+<!-- AUTO-STATS:END -->
+
 </details>
+
+<p align="right">
+<!-- AUTO-STAMP:START -->
+<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 06:03 UTC</code></sub>
+<!-- AUTO-STAMP:END -->
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -417,7 +472,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API — *
 
 ### <code>07</code> &nbsp; Connect with me
 
-Always up for talking about local-first tools, weird web experiments, indie SaaS, or collaborations that don't take themselves too seriously.
+Always up for talking about local-first tools, WebGL/3D experiments, indie SaaS, or collaborations that don't take themselves too seriously.
 
 <p>
   <a href="https://github.com/preetox">
@@ -430,6 +485,10 @@ Always up for talking about local-first tools, weird web experiments, indie SaaS
   &nbsp;
   <a href="https://github.com/preetox/foxcode">
     <img src="https://img.shields.io/badge/Explore-FOXCODE-E07A3F?style=for-the-badge&logo=electron&logoColor=0B0B0D" alt="Explore FOXCODE" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/preetox/pxl3d">
+    <img src="https://img.shields.io/badge/Explore-PXL3D-38BDF8?style=for-the-badge&logo=threedotjs&logoColor=0B0B0D" alt="Explore PXL3D" />
   </a>
   &nbsp;
   <a href="https://github.com/preetox/freeverse">

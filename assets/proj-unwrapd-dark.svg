@@ -71,7 +71,7 @@
     <rect x="0" y="0" width="1000" height="2.5" fill="url(#p-top-uw-dark)" />
     <rect class="p-edge-uw" x="0" y="0" width="190" height="2.5" fill="url(#p-sheen-uw-dark)" />
 
-    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#D4AC4A">06</text>
+    <text x="38" y="42" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#D4AC4A">07</text>
     <g transform="translate(76, 27)">
       <rect width="141" height="21" rx="10.5" fill="#1B1B22" stroke="#24242D" stroke-width="1" />
       <circle class="s-sonar-uw" cx="11" cy="10.5" r="3" fill="#D4AC4A" />
