@@ -417,13 +417,13 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Total contributions (12m)</td>
-      <td align="right"><strong>184</strong></td>
-      <td>17 public commits &middot; 1 PR &middot; 161 private contributions</td>
+      <td align="right"><strong>185</strong></td>
+      <td>18 public commits &middot; 1 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
     </tr>
     <tr>
       <td>Active days</td>
       <td align="right"><strong>25</strong></td>
-      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 163</td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 164</td>
     </tr>
     <tr>
       <td>Current / longest streak</td>
@@ -437,18 +437,18 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Repositories</td>
-      <td align="right"><strong>12</strong></td>
-      <td>4 public &middot; 8 private (incl. profile repo)</td>
+      <td align="right"><strong>4</strong></td>
+      <td>public repositories (incl. profile repo)</td>
     </tr>
     <tr>
       <td>Stars received</td>
-      <td align="right"><strong>8</strong></td>
-      <td>3 on public repos &middot; 5 on private repos</td>
+      <td align="right"><strong>3</strong></td>
+      <td>across public repositories</td>
     </tr>
     <tr>
       <td>Followers / Following</td>
       <td align="right"><strong>2 / 2</strong></td>
-      <td>Auto-synced <code>2026-12-31 06:03 UTC</code></td>
+      <td>Auto-synced <code>2026-12-31 06:04 UTC</code></td>
     </tr>
   </tbody>
 </table>
@@ -458,7 +458,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
 
 <p align="right">
 <!-- AUTO-STAMP:START -->
-<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 06:03 UTC</code></sub>
+<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 06:04 UTC</code></sub>
 <!-- AUTO-STAMP:END -->
 </p>
 

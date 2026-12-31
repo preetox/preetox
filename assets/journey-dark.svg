@@ -29,7 +29,7 @@
   <g clip-path="url(#j-clip-dark)">
     <rect width="1200" height="258" fill="#131318" />
     <text x="36" y="32" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#72707E">BUILD TIMELINE · AUTO-SYNCED REPO MILESTONES</text>
-    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#38BDF8">12 REPOS TOTAL</text>
+    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#38BDF8">4 PUBLIC REPOS</text>
     <line x1="90" y1="130" x2="1104" y2="130" stroke="#24242D" stroke-width="2" />
     <line x1="90" y1="130" x2="1050" y2="130" stroke="url(#j-line-dark)" stroke-width="2.4" />
     <rect class="j-travel" x="0" y="128.2" width="140" height="3.6" rx="1.8" fill="url(#j-pulse-dark)" />
