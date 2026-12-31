@@ -282,7 +282,7 @@ Seven projects that define how I think and build. Click any card to jump to its 
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | ---: | :--- |
-| [**`pxl3d`**](https://github.com/preetox/pxl3d) | Open-Source 3D Particle Engine & Creative Studio — Turn Pixels Into Dimensions. | `TypeScript` | 0 | `2026-12-31` |
+| [**`pxl3d`**](https://github.com/preetox/pxl3d) | Spatial creative studio for 3D image-to-particle art (up to 1M dots) and real 4D geometry — l… | `TypeScript` | 2 | `2026-12-31` |
 | [**`freeverse`**](https://github.com/preetox/freeverse) | FREEVERSE — The internet has more to offer. Find it. Open-source directory of verified free t… | `JavaScript` | 1 | `2026-12-25` |
 | [**`foxcode`**](https://github.com/preetox/foxcode) | FOXCODE — Free, open-source, local-first autonomous AI development environment. Your AI. Your… | `TypeScript` | 2 | `2026-12-25` |
 <!-- AUTO-REPOS:END -->
@@ -417,13 +417,13 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Total contributions (12m)</td>
-      <td align="right"><strong>185</strong></td>
-      <td>18 public commits &middot; 1 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
+      <td align="right"><strong>190</strong></td>
+      <td>22 public commits &middot; 1 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
     </tr>
     <tr>
       <td>Active days</td>
       <td align="right"><strong>25</strong></td>
-      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 164</td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169</td>
     </tr>
     <tr>
       <td>Current / longest streak</td>
@@ -442,13 +442,13 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Stars received</td>
-      <td align="right"><strong>3</strong></td>
+      <td align="right"><strong>5</strong></td>
       <td>across public repositories</td>
     </tr>
     <tr>
       <td>Followers / Following</td>
       <td align="right"><strong>2 / 2</strong></td>
-      <td>Auto-synced <code>2026-12-31 06:04 UTC</code></td>
+      <td>Auto-synced <code>2026-12-31 19:43 UTC</code></td>
     </tr>
   </tbody>
 </table>
@@ -458,7 +458,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
 
 <p align="right">
 <!-- AUTO-STAMP:START -->
-<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 06:04 UTC</code></sub>
+<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 19:43 UTC</code></sub>
 <!-- AUTO-STAMP:END -->
 </p>
 
