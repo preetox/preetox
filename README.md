@@ -282,6 +282,7 @@ Seven projects that define how I think and build. Click any card to jump to its 
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | ---: | :--- |
+| [**`krypt`**](https://github.com/preetox/krypt) | KRYPT — Independent, privacy-first Android browser built with Kotlin, Jetpack Compose, and Ge… | `Kotlin` | 0 | `2027-01-01` |
 | [**`pxl3d`**](https://github.com/preetox/pxl3d) | Spatial creative studio for 3D image-to-particle art (up to 1M dots) and real 4D geometry — l… | `TypeScript` | 2 | `2026-12-31` |
 | [**`freeverse`**](https://github.com/preetox/freeverse) | FREEVERSE — The internet has more to offer. Find it. Open-source directory of verified free t… | `JavaScript` | 1 | `2026-12-25` |
 | [**`foxcode`**](https://github.com/preetox/foxcode) | FOXCODE — Free, open-source, local-first autonomous AI development environment. Your AI. Your… | `TypeScript` | 2 | `2026-12-25` |
@@ -417,18 +418,18 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Total contributions (12m)</td>
-      <td align="right"><strong>190</strong></td>
-      <td>22 public commits &middot; 1 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
+      <td align="right"><strong>201</strong></td>
+      <td>29 public commits &middot; 2 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
     </tr>
     <tr>
       <td>Active days</td>
-      <td align="right"><strong>25</strong></td>
-      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169</td>
+      <td align="right"><strong>26</strong></td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169 &middot; Jan: 11</td>
     </tr>
     <tr>
       <td>Current / longest streak</td>
-      <td align="right"><strong>14d / 14d</strong></td>
-      <td>Dec 18–Dec 31</td>
+      <td align="right"><strong>15d / 15d</strong></td>
+      <td>Dec 18–Jan 01</td>
     </tr>
     <tr>
       <td>Peak single day</td>
@@ -437,7 +438,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Repositories</td>
-      <td align="right"><strong>4</strong></td>
+      <td align="right"><strong>5</strong></td>
       <td>public repositories (incl. profile repo)</td>
     </tr>
     <tr>
@@ -448,7 +449,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     <tr>
       <td>Followers / Following</td>
       <td align="right"><strong>2 / 2</strong></td>
-      <td>Auto-synced <code>2026-12-31 19:43 UTC</code></td>
+      <td>Auto-synced <code>2027-01-01 06:20 UTC</code></td>
     </tr>
   </tbody>
 </table>
@@ -458,7 +459,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
 
 <p align="right">
 <!-- AUTO-STAMP:START -->
-<sub>Auto-synced from GitHub API &middot; last updated <code>2026-12-31 19:43 UTC</code></sub>
+<sub>Auto-synced from GitHub API &middot; last updated <code>2027-01-01 06:20 UTC</code></sub>
 <!-- AUTO-STAMP:END -->
 </p>
 
