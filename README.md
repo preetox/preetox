@@ -418,13 +418,13 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Total contributions (12m)</td>
-      <td align="right"><strong>201</strong></td>
-      <td>29 public commits &middot; 2 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
+      <td align="right"><strong>210</strong></td>
+      <td>37 public commits &middot; 3 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
     </tr>
     <tr>
       <td>Active days</td>
       <td align="right"><strong>26</strong></td>
-      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169 &middot; Jan: 11</td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169 &middot; Jan: 20</td>
     </tr>
     <tr>
       <td>Current / longest streak</td>
@@ -449,7 +449,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     <tr>
       <td>Followers / Following</td>
       <td align="right"><strong>2 / 2</strong></td>
-      <td>Auto-synced <code>2027-01-01 06:20 UTC</code></td>
+      <td>Auto-synced <code>2027-01-01 19:42 UTC</code></td>
     </tr>
   </tbody>
 </table>
@@ -459,7 +459,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
 
 <p align="right">
 <!-- AUTO-STAMP:START -->
-<sub>Auto-synced from GitHub API &middot; last updated <code>2027-01-01 06:20 UTC</code></sub>
+<sub>Auto-synced from GitHub API &middot; last updated <code>2027-01-01 19:42 UTC</code></sub>
 <!-- AUTO-STAMP:END -->
 </p>
 
