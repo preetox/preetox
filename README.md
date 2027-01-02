@@ -282,7 +282,9 @@ Seven projects that define how I think and build. Click any card to jump to its 
 <!-- AUTO-REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | ---: | :--- |
+| [**`PocketServer`**](https://github.com/preetox/PocketServer) | Open-source (Apache-2.0) Android app that turns a phone into a calm, local-first static web h… | `Kotlin` | 0 | `2027-01-02` |
 | [**`DropLink`**](https://github.com/preetox/DropLink) | Open-source, offline-first, high-performance peer-to-peer file transfer powered by ATE-X (Ada… | `Rust` | 0 | `2027-01-02` |
+| [**`ate-x`**](https://github.com/preetox/ate-x) | ATE-X — Adaptive Transfer Engine X: independent, high-performance, secure Rust data-transfer… | `Rust` | 0 | `2027-01-02` |
 | [**`krypt`**](https://github.com/preetox/krypt) | KRYPT — Independent, privacy-first Android browser built with Kotlin, Jetpack Compose, and Ge… | `Kotlin` | 0 | `2027-01-01` |
 | [**`pxl3d`**](https://github.com/preetox/pxl3d) | Spatial creative studio for 3D image-to-particle art (up to 1M dots) and real 4D geometry — l… | `TypeScript` | 2 | `2026-12-31` |
 | [**`freeverse`**](https://github.com/preetox/freeverse) | FREEVERSE — The internet has more to offer. Find it. Open-source directory of verified free t… | `JavaScript` | 1 | `2026-12-25` |
@@ -419,13 +421,13 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Total contributions (12m)</td>
-      <td align="right"><strong>213</strong></td>
-      <td>39 public commits &middot; 3 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
+      <td align="right"><strong>221</strong></td>
+      <td>45 public commits &middot; 3 PR (add <code>PROFILE_TOKEN</code> secret for private totals)</td>
     </tr>
     <tr>
       <td>Active days</td>
       <td align="right"><strong>27</strong></td>
-      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169 &middot; Jan: 23</td>
+      <td>Jan: 1 &middot; Nov: 20 &middot; Dec: 169 &middot; Jan: 31</td>
     </tr>
     <tr>
       <td>Current / longest streak</td>
@@ -439,7 +441,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     </tr>
     <tr>
       <td>Repositories</td>
-      <td align="right"><strong>6</strong></td>
+      <td align="right"><strong>8</strong></td>
       <td>public repositories (incl. profile repo)</td>
     </tr>
     <tr>
@@ -450,7 +452,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
     <tr>
       <td>Followers / Following</td>
       <td align="right"><strong>2 / 2</strong></td>
-      <td>Auto-synced <code>2027-01-02 05:45 UTC</code></td>
+      <td>Auto-synced <code>2027-01-02 13:25 UTC</code></td>
     </tr>
   </tbody>
 </table>
@@ -460,7 +462,7 @@ Everything below is pulled directly from the GitHub GraphQL &amp; REST API and *
 
 <p align="right">
 <!-- AUTO-STAMP:START -->
-<sub>Auto-synced from GitHub API &middot; last updated <code>2027-01-02 05:45 UTC</code></sub>
+<sub>Auto-synced from GitHub API &middot; last updated <code>2027-01-02 13:25 UTC</code></sub>
 <!-- AUTO-STAMP:END -->
 </p>
 

@@ -29,7 +29,7 @@
   <g clip-path="url(#j-clip-dark)">
     <rect width="1200" height="258" fill="#131318" />
     <text x="36" y="32" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#72707E">BUILD TIMELINE · AUTO-SYNCED REPO MILESTONES</text>
-    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#38BDF8">6 PUBLIC REPOS</text>
+    <text x="1164" y="32" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#38BDF8">8 PUBLIC REPOS</text>
     <line x1="90" y1="130" x2="1104" y2="130" stroke="#24242D" stroke-width="2" />
     <line x1="90" y1="130" x2="1050" y2="130" stroke="url(#j-line-dark)" stroke-width="2.4" />
     <rect class="j-travel" x="0" y="128.2" width="140" height="3.6" rx="1.8" fill="url(#j-pulse-dark)" />
@@ -87,8 +87,8 @@
       <circle cx="1050" cy="130" r="10" fill="#3BB584" opacity="0" class="j-ring" style="animation-delay:4.40s" />
       <circle cx="1050" cy="130" r="5.8" fill="#131318" stroke="#3BB584" stroke-width="2.2" class="j-node" style="animation-delay:4.40s" />
       <text x="1050" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.2" letter-spacing="1.1" fill="#3BB584">JAN 02</text>
-      <text x="1050" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F4F2ED">DropLink</text>
-      <text x="1050" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#72707E">Open-source, offline-f</text>
+      <text x="1050" y="75" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F4F2ED">PocketServer</text>
+      <text x="1050" y="91" text-anchor="middle" font-family="'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11" fill="#72707E">Open-source (Apache-2.</text>
     </g>
     <circle class="j-next" cx="1096" cy="130" r="3" fill="#38BDF8" />
     <text x="1128" y="133.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" fill="#38BDF8">NEXT?</text>
